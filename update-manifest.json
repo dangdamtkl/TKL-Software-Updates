@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T21:12:27.3278673+07:00",
+  "generatedAt": "2026-11-29T16:51:12.6860710+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.0.33",
-      "publishedAt": "2026-11-26",
-      "releaseNotes": "Bản cập nhật v1.0.33 (Build 34): Bổ sung tính năng chỉnh sửa Tên và Địa chỉ Dự án / Công trình (kèm nút điền nhanh địa chỉ theo GPS hiện tại) trên cả 3 nền tảng: ứng dụng Android APK, Web di động PWA (/m/) và Web Quản trị; nâng cấp nút Hỗ trợ thêm ra Màn hình chính (PWA) trên /m/ và bảo toàn cấu hình nhóm Lark khi cập nhật thông tin dự án.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.33.apk",
-      "apkSha256": "6EE4C7AEADEA1BF1DF21979557A36FF4B05EC19296A44472841F85AB663D26D7",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.33.apk",
-      "installerSha256": "6EE4C7AEADEA1BF1DF21979557A36FF4B05EC19296A44472841F85AB663D26D7"
+      "latestVersion": "1.0.34",
+      "publishedAt": "2026-11-29",
+      "releaseNotes": "Bản cập nhật v1.0.34 (Build 35): Khắc phục triệt để lỗi không phát được video (chuẩn hóa MIME video/mp4 & hỗ trợ HEAD/Range) và bổ sung đầy đủ ảnh đại diện (thumbnail) kèm nút Play & thời lượng cho video trên cả 3 nền tảng (Android APK, Web di động PWA /m/ và Web Quản trị), đồng thời tự động tạo ảnh đại diện cho video cũ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.34.apk",
+      "apkSha256": "1998C6C07A1F3D70BFEF886A9261EFA9DE588E1A9AD4B66E28D244E600392BFF",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.34.apk",
+      "installerSha256": "1998C6C07A1F3D70BFEF886A9261EFA9DE588E1A9AD4B66E28D244E600392BFF"
     }
   }
 }
