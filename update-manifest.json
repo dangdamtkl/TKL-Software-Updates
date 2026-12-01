@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T10:19:32.7211654+07:00",
+  "generatedAt": "2026-12-01T16:24:38.2909360+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.0.36",
+      "latestVersion": "1.0.37",
       "publishedAt": "2026-12-01",
-      "releaseNotes": "Cải thiện nhận diện camera siêu rộng khi camera chính chỉ hỗ trợ từ 1x. Cho phép mở ống kính phụ tương thích ngay cả khi ống kính không hỗ trợ đèn flash.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.36.apk",
-      "apkSha256": "419B8533CED44843B7171DC5490BEA4AE41CFC8A42F8BB7A78813B501E759163",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.36.apk",
-      "installerSha256": "419B8533CED44843B7171DC5490BEA4AE41CFC8A42F8BB7A78813B501E759163"
+      "releaseNotes": "Bản cập nhật v1.0.37 (Build 38): Sửa lỗi zoom — không còn nhảy zoom hoặc chuyển qua lại giữa ống kính 0.5x và 1x khi chụm 2 ngón; ảnh chụp và video luôn đúng mức zoom đang xem (chờ camera áp xong mức zoom rồi mới chụp/quay).",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.37.apk",
+      "apkSha256": "79AD08A61725B9682DCCB8C0797291E420B98BA0F895142AD6146AE456D5E8DE",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.37.apk",
+      "installerSha256": "79AD08A61725B9682DCCB8C0797291E420B98BA0F895142AD6146AE456D5E8DE"
     }
   }
 }
