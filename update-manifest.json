@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:34:38.8854908+07:00",
+  "generatedAt": "2026-12-04T20:57:31.5132320+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.0.39",
+      "latestVersion": "1.0.40",
       "publishedAt": "2026-12-04",
-      "releaseNotes": "Bản sửa lỗi khẩn v1.0.39 (Build 40): Khắc phục lỗi bản 1.0.38 không mở được ứng dụng. Giữ nguyên các tính năng của 1.0.38: tự gửi ảnh chờ đồng bộ khi đã tắt ứng dụng, gửi video lớn theo từng phần và gửi tiếp khi mạng chập chờn, nhật ký chẩn đoán gửi về máy chủ.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.39.apk",
-      "apkSha256": "8B54D3A7CB0EE412C255DEF9ABEAD06DACB5A1D03F72A59A052A2605F8A2A9E3",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.39.apk",
-      "installerSha256": "8B54D3A7CB0EE412C255DEF9ABEAD06DACB5A1D03F72A59A052A2605F8A2A9E3",
+      "releaseNotes": "Bản cập nhật v1.0.40 (Build 41): Tự gia hạn phiên đăng nhập khi còn dưới 7 ngày (lúc mở app, khi quay lại app và khi đồng bộ nền), nhân viên dùng thường xuyên sẽ không bị đăng xuất sau 30 ngày.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.40.apk",
+      "apkSha256": "09EF9E9C9BB49F0CEAE5C335287F98476E4E98E78DF8890CD103EB8D50A7C13B",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.40.apk",
+      "installerSha256": "09EF9E9C9BB49F0CEAE5C335287F98476E4E98E78DF8890CD103EB8D50A7C13B",
       "rolloutPercent": 100
     }
   }
