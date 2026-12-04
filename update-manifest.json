@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:09:09.4071268+07:00",
+  "generatedAt": "2026-12-04T20:34:38.8854908+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.0.38",
+      "latestVersion": "1.0.39",
       "publishedAt": "2026-12-04",
-      "releaseNotes": "Bản cập nhật v1.0.38 (Build 39): Tự động gửi ảnh chờ đồng bộ cả khi đã tắt ứng dụng (khoảng 15 phút một lần khi có mạng); video lớn được gửi theo từng phần và gửi tiếp từ chỗ dừng khi mạng chập chờn; tự gửi nhật ký lỗi đồng bộ về máy chủ (không kèm ảnh hay mật khẩu) và thêm nút \"Gửi nhật ký chẩn đoán\" trong Cài đặt; hỗ trợ phát hành cập nhật theo từng đợt.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.38.apk",
-      "apkSha256": "576F61E2D4C279C3B010D5957DB56AAA36ABE87ABDC36C0A45CAFEC32870EDBF",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.38.apk",
-      "installerSha256": "576F61E2D4C279C3B010D5957DB56AAA36ABE87ABDC36C0A45CAFEC32870EDBF",
+      "releaseNotes": "Bản sửa lỗi khẩn v1.0.39 (Build 40): Khắc phục lỗi bản 1.0.38 không mở được ứng dụng. Giữ nguyên các tính năng của 1.0.38: tự gửi ảnh chờ đồng bộ khi đã tắt ứng dụng, gửi video lớn theo từng phần và gửi tiếp khi mạng chập chờn, nhật ký chẩn đoán gửi về máy chủ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.39.apk",
+      "apkSha256": "8B54D3A7CB0EE412C255DEF9ABEAD06DACB5A1D03F72A59A052A2605F8A2A9E3",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.39.apk",
+      "installerSha256": "8B54D3A7CB0EE412C255DEF9ABEAD06DACB5A1D03F72A59A052A2605F8A2A9E3",
       "rolloutPercent": 100
     }
   }
