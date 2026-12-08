@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:57:31.5132320+07:00",
+  "generatedAt": "2026-12-08T23:34:27.2761512+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -14,13 +14,13 @@
     },
     "TKLPdfStudio": {
       "appName": "TKLPdfStudio (TKL PDF)",
-      "latestVersion": "2.1.0",
-      "publishedAt": "2026-11-22",
-      "releaseNotes": "Bản cập nhật v2.1.0: Nâng cấp toàn diện lõi xử lý PDF (PDFsharp-WPF 6.2.4, PDFium chromium/8165, mã hóa AES-256, Working Copy Undo/Redo thống nhất); bổ sung chú thích chuẩn ISO /Annots & XFDF, tầng CAD OCG, Bookmarks, Đính kèm, Tìm kiếm NFC/ReDoS, đo bóc bản vẽ CAD có bắt điểm & đơn vị ha, so sánh PDF & nén thông minh; viewport ảo hóa High-DPI và in vector N-Up/Poster; chỉnh sửa nội dung gốc & Redaction xóa vĩnh viễn cấp content-stream; OCR tiếng Việt ngoại tuyến (Tesseract 5) & biểu mẫu AcroForm; chuyển đổi Office (RTF/DOCX/XLSX/MD) & xử lý hàng loạt; ký số X.509 (CAdES-BES/USB Token/PFX/TSA/LTV) & chuẩn PDF/A-2b; giao diện Sáng/Tối, 20 tệp mở gần đây (MRU), 100% Accessibility, ghi log lỗi có cấu trúc và tối ưu bộ nhớ.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.1.0.exe",
-      "installerSha256": "167C6A2857E09A590ABBDAB95E9981178A0B8D4B5F42F21FE74445CFB0690FD0",
+      "latestVersion": "2.1.1",
+      "publishedAt": "2026-12-08",
+      "releaseNotes": "Bản vá v2.1.1: Khắc phục lỗi không in được khổ A3 (và các khổ lớn khác) ra máy in thật — khổ giấy chọn trong cửa sổ in nay được áp dụng đúng cho từng tờ, trang được căn vừa khít và tự xoay theo giấy; cửa sổ in đóng ngay khi nhấn In và lệnh in chạy nền.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.1.1.exe",
+      "installerSha256": "2807913B5BA58907C1C7F3571A8094DCAB8694A7C22AB4A0AC06D920911D14BC",
       "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio.exe",
-      "portableSha256": "9856AA23131A426C210CC0C2A0AB15268137A5B6A8332797875DD5207819C777"
+      "portableSha256": "9F543D7AC8C6FDBD20533FD625E70326E199AE8555F23AB7AC547BAE7F7DD810"
     },
     "TKLOfficeStudio": {
       "appName": "TKLOfficeStudio (TKL Office)",
@@ -70,8 +70,7 @@
       "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.40.apk",
       "apkSha256": "09EF9E9C9BB49F0CEAE5C335287F98476E4E98E78DF8890CD103EB8D50A7C13B",
       "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.40.apk",
-      "installerSha256": "09EF9E9C9BB49F0CEAE5C335287F98476E4E98E78DF8890CD103EB8D50A7C13B",
-      "rolloutPercent": 100
+      "installerSha256": "09EF9E9C9BB49F0CEAE5C335287F98476E4E98E78DF8890CD103EB8D50A7C13B"
     }
   }
 }
