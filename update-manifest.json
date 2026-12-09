@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T23:34:27.2761512+07:00",
+  "generatedAt": "2026-12-09T22:35:28.607625+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.0.40",
-      "publishedAt": "2026-12-04",
-      "releaseNotes": "Bản cập nhật v1.0.40 (Build 41): Tự gia hạn phiên đăng nhập khi còn dưới 7 ngày (lúc mở app, khi quay lại app và khi đồng bộ nền), nhân viên dùng thường xuyên sẽ không bị đăng xuất sau 30 ngày.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.40.apk",
-      "apkSha256": "09EF9E9C9BB49F0CEAE5C335287F98476E4E98E78DF8890CD103EB8D50A7C13B",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.40.apk",
-      "installerSha256": "09EF9E9C9BB49F0CEAE5C335287F98476E4E98E78DF8890CD103EB8D50A7C13B"
+      "latestVersion": "1.0.41",
+      "publishedAt": "2026-12-09",
+      "releaseNotes": "Bản cập nhật v1.0.41 (Build 42): Đóng dấu ảnh nhanh hơn (vẽ tem song song lúc chụp, ghép ảnh một lần, lưu ảnh gốc song song, bản đồ mini chờ tối đa 1,2 giây khi mạng yếu); chụp ảnh ở độ phân giải tối đa của cảm biến; thêm nút chỉnh màu ảnh (Tự nhiên / Tươi sáng / Rực rỡ, độ sáng, tương phản, bão hoà, ấm/lạnh) với mặc định Tươi sáng cho ảnh sáng và tươi hơn.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.41.apk",
+      "apkSha256": "E2B7E1D26C9DDA94AC233E5EC3E62C355D69BD8711706B82C426CA4EFA7AE5F3",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.41.apk",
+      "installerSha256": "E2B7E1D26C9DDA94AC233E5EC3E62C355D69BD8711706B82C426CA4EFA7AE5F3"
     }
   }
 }
