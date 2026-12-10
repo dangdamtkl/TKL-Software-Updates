@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.1.0",
+      "latestVersion": "1.2.0",
       "publishedAt": "2026-12-10",
-      "releaseNotes": "Bản cập nhật v1.1.0 (Build 44): Bản đồ ảnh trên ứng dụng gom các ảnh gần nhau thành vòng tròn có số, giống trang web quản trị; phóng to để tách nhóm, bấm vào nhóm ảnh cùng một chỗ để xem danh sách. Bản iPhone/PWA cũng gom ảnh theo số và ghi đúng hướng chụp lên tem.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.1.0.apk",
-      "apkSha256": "23900A79BF8D929685B2D9B50E7681BC0FDD4E496AF9A904CC4F6B021D59E504",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.1.0.apk",
-      "installerSha256": "23900A79BF8D929685B2D9B50E7681BC0FDD4E496AF9A904CC4F6B021D59E504"
+      "releaseNotes": "Bản cập nhật v1.2.0 (Build 45): Ảnh mới tự hiện, không cần tải lại. Tab Ảnh Cloud và Bản đồ trên ứng dụng, trang web quản trị (Ảnh, Bản đồ, Tổng quan) và bản iPhone tự cập nhật khi có người tải ảnh lên, khi mở lại ứng dụng và mỗi phút; ảnh mới nằm trên cùng, vị trí đang xem và mức phóng to bản đồ được giữ nguyên.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.2.0.apk",
+      "apkSha256": "82A82FD322D8E4263891030B0C666CF7FAEC96E15BBF043D9B555D07DE18F0C4",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.2.0.apk",
+      "installerSha256": "82A82FD322D8E4263891030B0C666CF7FAEC96E15BBF043D9B555D07DE18F0C4"
     }
   }
 }
