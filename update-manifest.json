@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.5.0",
+      "latestVersion": "1.6.0",
       "publishedAt": "2026-12-10",
-      "releaseNotes": "Bản cập nhật v1.5.0 (Build 51): Trang quản trị chuyển được ảnh chụp nhầm dự án sang dự án đúng và vẽ lại tem với tên dự án mới (giữ bản tem cũ). Kèm bản 1.4.x: bản đồ GPS mở tại vị trí dự án, đặt vị trí dự án ở giữa màn hình; bản 1.3.0: ảnh và video không còn bị kẹt khi đồng bộ, ứng dụng tự nhắc khi có bản mới.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.5.0.apk",
-      "apkSha256": "15F11E47EE7FD14C41E7B4884B486DEEF6F93EF88B967F0D1405B97502FD8394",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.5.0.apk",
-      "installerSha256": "15F11E47EE7FD14C41E7B4884B486DEEF6F93EF88B967F0D1405B97502FD8394"
+      "releaseNotes": "Bản cập nhật v1.6.0 (Build 52): Trang quản trị đánh dấu đỏ ảnh chụp xa vị trí dự án (có thể chọn nhầm dự án) trên bản đồ GPS và thư viện, và chuyển dự án được ngay trên bản đồ. Kèm bản 1.5.0: chuyển ảnh sang dự án đúng và vẽ lại tem; bản 1.4.x: bản đồ GPS mở tại vị trí dự án; bản 1.3.0: ảnh và video không còn bị kẹt khi đồng bộ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.6.0.apk",
+      "apkSha256": "2E999A45D455994E8138DA6D03D3FF1DB9792FA8621C835B0DEBFF88D0B31664",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.6.0.apk",
+      "installerSha256": "2E999A45D455994E8138DA6D03D3FF1DB9792FA8621C835B0DEBFF88D0B31664"
     }
   }
 }
