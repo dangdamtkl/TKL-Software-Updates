@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.2.1",
+      "latestVersion": "1.3.0",
       "publishedAt": "2026-12-10",
-      "releaseNotes": "Bản vá v1.2.1 (Build 46): Sửa lỗi bản iPhone (PWA) không đồng bộ được ảnh khi mạng ở công trình yếu: ảnh được gửi thành từng phần nhỏ, phần đã gửi được giữ lại khi mạng chập chờn và lần sau gửi tiếp, không còn bị hủy sau 90 giây. Kèm các tính năng của v1.2.0: ảnh mới tự hiện trên ứng dụng và trang web mà không cần tải lại.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.2.1.apk",
-      "apkSha256": "BB2EC08A3E694E1B7A10B0E83773A70B9EE5064D72A54702BA1302E4E77D120D",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.2.1.apk",
-      "installerSha256": "BB2EC08A3E694E1B7A10B0E83773A70B9EE5064D72A54702BA1302E4E77D120D"
+      "releaseNotes": "Bản cập nhật v1.3.0 (Build 47): Ảnh và video không còn bị kẹt khi đồng bộ: mất mạng không còn làm hết lượt gửi lại, tệp lỗi được tự gửi lại định kỳ thay vì dừng hẳn; video dài gửi được qua mạng (không còn lỗi 413). Ứng dụng tự hiện thông báo khi có bản cập nhật mới. Kèm các bản trước: ảnh mới tự hiện không cần tải lại, gom ảnh theo số trên bản đồ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.3.0.apk",
+      "apkSha256": "828FA24F9F361B0DF1737F1FB830EC8992375827626293368002F7CF81F734C8",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.3.0.apk",
+      "installerSha256": "828FA24F9F361B0DF1737F1FB830EC8992375827626293368002F7CF81F734C8"
     }
   }
 }
