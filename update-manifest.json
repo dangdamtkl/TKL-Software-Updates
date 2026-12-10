@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.0.42",
+      "latestVersion": "1.1.0",
       "publishedAt": "2026-12-10",
-      "releaseNotes": "Bản cập nhật v1.0.42 (Build 43): Ảnh ngoại cảnh đẹp hơn: kiểu ảnh Ngoài trời (mặc định) làm sáng vùng tối nhưng giữ màu trời, không cháy sáng, tăng màu xanh trời và cây; bấm một lần trên thanh camera để đổi Ngoài trời / Trong nhà / Tự nhiên. Dùng HDR của camera điện thoại khi máy hỗ trợ (tắt được trong Cài đặt) và chụp ở chế độ ưu tiên chất lượng. Bản đồ mini trên tem có hình quạt chỉ hướng camera.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.42.apk",
-      "apkSha256": "929E5E82AD8972374AE406AC990C5A88FADB6C31547C12406FB640E3F8860F1F",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.42.apk",
-      "installerSha256": "929E5E82AD8972374AE406AC990C5A88FADB6C31547C12406FB640E3F8860F1F"
+      "releaseNotes": "Bản cập nhật v1.1.0 (Build 44): Bản đồ ảnh trên ứng dụng gom các ảnh gần nhau thành vòng tròn có số, giống trang web quản trị; phóng to để tách nhóm, bấm vào nhóm ảnh cùng một chỗ để xem danh sách. Bản iPhone/PWA cũng gom ảnh theo số và ghi đúng hướng chụp lên tem.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.1.0.apk",
+      "apkSha256": "23900A79BF8D929685B2D9B50E7681BC0FDD4E496AF9A904CC4F6B021D59E504",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.1.0.apk",
+      "installerSha256": "23900A79BF8D929685B2D9B50E7681BC0FDD4E496AF9A904CC4F6B021D59E504"
     }
   }
 }
