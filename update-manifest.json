@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T22:35:28.607625+07:00",
+  "generatedAt": "2026-12-10T10:15:34.744837+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.0.41",
-      "publishedAt": "2026-12-09",
-      "releaseNotes": "Bản cập nhật v1.0.41 (Build 42): Đóng dấu ảnh nhanh hơn (vẽ tem song song lúc chụp, ghép ảnh một lần, lưu ảnh gốc song song, bản đồ mini chờ tối đa 1,2 giây khi mạng yếu); chụp ảnh ở độ phân giải tối đa của cảm biến; thêm nút chỉnh màu ảnh (Tự nhiên / Tươi sáng / Rực rỡ, độ sáng, tương phản, bão hoà, ấm/lạnh) với mặc định Tươi sáng cho ảnh sáng và tươi hơn.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.41.apk",
-      "apkSha256": "E2B7E1D26C9DDA94AC233E5EC3E62C355D69BD8711706B82C426CA4EFA7AE5F3",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.41.apk",
-      "installerSha256": "E2B7E1D26C9DDA94AC233E5EC3E62C355D69BD8711706B82C426CA4EFA7AE5F3"
+      "latestVersion": "1.0.42",
+      "publishedAt": "2026-12-10",
+      "releaseNotes": "Bản cập nhật v1.0.42 (Build 43): Ảnh ngoại cảnh đẹp hơn: kiểu ảnh Ngoài trời (mặc định) làm sáng vùng tối nhưng giữ màu trời, không cháy sáng, tăng màu xanh trời và cây; bấm một lần trên thanh camera để đổi Ngoài trời / Trong nhà / Tự nhiên. Dùng HDR của camera điện thoại khi máy hỗ trợ (tắt được trong Cài đặt) và chụp ở chế độ ưu tiên chất lượng. Bản đồ mini trên tem có hình quạt chỉ hướng camera.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.42.apk",
+      "apkSha256": "929E5E82AD8972374AE406AC990C5A88FADB6C31547C12406FB640E3F8860F1F",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.0.42.apk",
+      "installerSha256": "929E5E82AD8972374AE406AC990C5A88FADB6C31547C12406FB640E3F8860F1F"
     }
   }
 }
