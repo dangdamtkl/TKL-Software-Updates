@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.2.0",
+      "latestVersion": "1.2.1",
       "publishedAt": "2026-12-10",
-      "releaseNotes": "Bản cập nhật v1.2.0 (Build 45): Ảnh mới tự hiện, không cần tải lại. Tab Ảnh Cloud và Bản đồ trên ứng dụng, trang web quản trị (Ảnh, Bản đồ, Tổng quan) và bản iPhone tự cập nhật khi có người tải ảnh lên, khi mở lại ứng dụng và mỗi phút; ảnh mới nằm trên cùng, vị trí đang xem và mức phóng to bản đồ được giữ nguyên.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.2.0.apk",
-      "apkSha256": "82A82FD322D8E4263891030B0C666CF7FAEC96E15BBF043D9B555D07DE18F0C4",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.2.0.apk",
-      "installerSha256": "82A82FD322D8E4263891030B0C666CF7FAEC96E15BBF043D9B555D07DE18F0C4"
+      "releaseNotes": "Bản vá v1.2.1 (Build 46): Sửa lỗi bản iPhone (PWA) không đồng bộ được ảnh khi mạng ở công trình yếu: ảnh được gửi thành từng phần nhỏ, phần đã gửi được giữ lại khi mạng chập chờn và lần sau gửi tiếp, không còn bị hủy sau 90 giây. Kèm các tính năng của v1.2.0: ảnh mới tự hiện trên ứng dụng và trang web mà không cần tải lại.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.2.1.apk",
+      "apkSha256": "BB2EC08A3E694E1B7A10B0E83773A70B9EE5064D72A54702BA1302E4E77D120D",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.2.1.apk",
+      "installerSha256": "BB2EC08A3E694E1B7A10B0E83773A70B9EE5064D72A54702BA1302E4E77D120D"
     }
   }
 }
