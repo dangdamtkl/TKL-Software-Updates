@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.4.0",
+      "latestVersion": "1.4.1",
       "publishedAt": "2026-12-10",
-      "releaseNotes": "Bản cập nhật v1.4.0 (Build 48): Khi chọn dự án, bản đồ GPS mở ngay tại khu vực công trường của dự án (theo vị trí dự án đã đặt, hoặc vị trí giữa các ảnh), ảnh chụp ở nơi khác không còn làm bản đồ thu nhỏ. Kèm bản 1.3.0: ảnh và video không còn bị kẹt khi đồng bộ; ứng dụng tự nhắc khi có bản mới.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.4.0.apk",
-      "apkSha256": "55C47F21EA91E43B15B9D1487D8011D2F5A2E30E48B326F8B31F78640D522F02",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.4.0.apk",
-      "installerSha256": "55C47F21EA91E43B15B9D1487D8011D2F5A2E30E48B326F8B31F78640D522F02"
+      "releaseNotes": "Bản cập nhật v1.4.1 (Build 49): Sửa ô dán vị trí dự án trên trang quản trị (đọc được link Google Maps, kể cả link rút gọn từ điện thoại). Kèm bản 1.4.0: khi chọn dự án, bản đồ GPS mở ngay tại khu vực công trường; bản 1.3.0: ảnh và video không còn bị kẹt khi đồng bộ, ứng dụng tự nhắc khi có bản mới.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.4.1.apk",
+      "apkSha256": "70854FF56FB17D1E43FF2C4E9B291313213BC0CBCCB1BD7483CC5D477487CF68",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.4.1.apk",
+      "installerSha256": "70854FF56FB17D1E43FF2C4E9B291313213BC0CBCCB1BD7483CC5D477487CF68"
     }
   }
 }
