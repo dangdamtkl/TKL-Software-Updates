@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T10:15:34.744837+07:00",
+  "generatedAt": "2026-12-10T20:40:28.0903245+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,14 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.6.0",
+      "latestVersion": "1.6.1",
       "publishedAt": "2026-12-10",
-      "releaseNotes": "Bản cập nhật v1.6.0 (Build 52): Trang quản trị đánh dấu đỏ ảnh chụp xa vị trí dự án (có thể chọn nhầm dự án) trên bản đồ GPS và thư viện, và chuyển dự án được ngay trên bản đồ. Kèm bản 1.5.0: chuyển ảnh sang dự án đúng và vẽ lại tem; bản 1.4.x: bản đồ GPS mở tại vị trí dự án; bản 1.3.0: ảnh và video không còn bị kẹt khi đồng bộ.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.6.0.apk",
-      "apkSha256": "2E999A45D455994E8138DA6D03D3FF1DB9792FA8621C835B0DEBFF88D0B31664",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.6.0.apk",
-      "installerSha256": "2E999A45D455994E8138DA6D03D3FF1DB9792FA8621C835B0DEBFF88D0B31664"
+      "releaseNotes": "Bản cập nhật v1.6.1 (Build 53): Bản đồ nhỏ trên tem luôn đặt vị trí chụp và hướng chụp ở chính giữa (trước đây bị lệch, có khi sát mép). Trang quản trị: các nút của bản đồ không còn đè lên ảnh khi phóng to xem ảnh. Kèm bản 1.6.0: đánh dấu đỏ ảnh chụp xa vị trí dự án và chuyển dự án ngay trên bản đồ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.6.1.apk",
+      "apkSha256": "1E791CA73D743A9CC3AD42033EA66B2AFA6DF6E40CB78F7DA1D0CB7155F964F9",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.6.1.apk",
+      "installerSha256": "1E791CA73D743A9CC3AD42033EA66B2AFA6DF6E40CB78F7DA1D0CB7155F964F9",
+      "rolloutPercent": 100
     }
   }
 }
