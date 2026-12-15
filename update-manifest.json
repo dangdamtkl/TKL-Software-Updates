@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:32:48.1757215+07:00",
+  "generatedAt": "2026-12-15T15:35:58.2339882+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.6.2",
-      "publishedAt": "2026-12-14",
-      "releaseNotes": "Bản cập nhật v1.6.2 (Build 54): Sửa lỗi đã chọn dự án (ví dụ Cooler Master) nhưng sau khi đăng nhập lại ứng dụng tự chuyển về dự án Trung Kiên. Ứng dụng nay nhớ dự án bạn đã chọn cho từng tài khoản.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.6.2.apk",
-      "apkSha256": "B30031D33E9664A1DF6099C93BF1A6CBE9638ADE2ED64BE63AF63E6A0FB48231",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.6.2.apk",
-      "installerSha256": "B30031D33E9664A1DF6099C93BF1A6CBE9638ADE2ED64BE63AF63E6A0FB48231",
+      "latestVersion": "1.7.0",
+      "publishedAt": "2026-12-15",
+      "releaseNotes": "Bản cập nhật v1.7.0 (Build 55): Sửa hướng chụp trên dấu và bản đồ nhỏ cho đúng hướng camera (dọc, ngang, camera trước). Đóng dấu ảnh cũ theo đúng ngày giờ và vị trí lưu trong ảnh, xem trước và sửa được giờ từng ảnh. Sửa lỗi giờ trên khung xem trước có lúc đứng yên. Cài mới sẽ vào dự án bạn chụp gần nhất. Hãy cài đè lên bản cũ, không gỡ ứng dụng trước.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
+      "apkSha256": "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
+      "installerSha256": "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
       "rolloutPercent": 100
     }
   }
