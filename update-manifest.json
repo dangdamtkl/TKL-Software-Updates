@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T15:35:58.2339882+07:00",
+  "generatedAt": "2026-12-16T11:27:11.1741772+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
-      "latestVersion": "1.3.0",
-      "publishedAt": "2026-11-23",
-      "releaseNotes": "Bản cập nhật v1.3.0: Nâng cấp toàn diện TKL Pen sau kiểm toán QA. Củng cố an toàn tương tác (thoát chế độ vẽ bằng phím Esc, viền chỉ báo 2px khi đang vẽ, tắt bảng trắng/đen ngay khi ẩn xuống khay hoặc chuyển về chuột, tự động đánh thức cửa sổ đang chạy khi mở trùng qua IPC, đa màn hình độc lập theo từng màn hình kèm tọa độ âm); nâng cấp công cụ vẽ và chú thích (tẩy gộp 1 lần kéo thành 1 bước Undo/Redo, chế độ Tẩy một phần EraseByPoint, tùy chọn Tô nền hình, điều chỉnh độ trong suốt 25%–100%, giữ Shift khóa góc 45°, thanh định dạng chữ trực tiếp Font/Đậm/Nghiêng/Nền, nháy đúp sửa chữ và kéo di chuyển chữ); nâng cấp chụp màn hình (khắc phục trôi tọa độ khi Undo/Redo sau khi dời vùng chọn, chụp Toàn màn hình/Cửa sổ hiện hành/Không kèm nét vẽ, xuất PNG nền trong suốt và JPEG, phím số 0–8 chuyển công cụ nhanh); tự động ghi nhớ trạng thái thanh công cụ, hỗ trợ cuộn DPI cao, đầy đủ nhãn Accessibility (AutomationProperties.Name & ToolTip), giới hạn lịch sử 100 bước và siết chặt bảo mật OTA (bắt buộc HTTPS + SHA-256).",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.3.0.exe",
-      "installerSha256": "CC52D556112C30E9381DF85C9043365A276809DCFC05D855A43A7438304B98CF",
+      "latestVersion": "1.4.0",
+      "publishedAt": "2026-12-16",
+      "releaseNotes": "Bản cập nhật v1.4.0: Thêm Bảng trắng nhiều trang. Mỗi trang giữ riêng nét vẽ, hình, chữ và lịch sử hoàn tác; ghi chú trên màn hình không bị lẫn với bảng. Chọn nền trắng, đen, ô ly hoặc dòng kẻ cho từng trang. Lưu bảng thành tệp .tklboard để mở lại và sửa tiếp; xuất trang hiện tại ra PNG hoặc toàn bộ các trang ra PDF. Sửa lỗi gõ chữ làm thanh công cụ bị che mất. Cập nhật biểu tượng TKL Pen mới.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.4.0.exe",
+      "installerSha256": "4B3D8AD7C451D34A474BF54F676E2719B394B8045CAB1F316D0C19DF6693410D",
       "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen.exe",
-      "portableSha256": "A1BA3633E5829C434222EB138DB9084B04C412C201A13044CEB4DC2AE3310A50"
+      "portableSha256": "9289C5273819F734A39BF420242EF706521BD7F6FBA06B279F3C234B01FA70E3"
     },
     "TKLPdfStudio": {
       "appName": "TKLPdfStudio (TKL PDF)",
