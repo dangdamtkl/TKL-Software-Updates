@@ -1,77 +1,77 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:18:33.0271526+07:00",
-  "apps": {
-    "TKLScreenPen": {
-      "appName": "TKL Pen",
-      "latestVersion": "1.4.0",
-      "publishedAt": "2026-12-16",
-      "releaseNotes": "Bản cập nhật v1.4.0: Thêm Bảng trắng nhiều trang. Mỗi trang giữ riêng nét vẽ, hình, chữ và lịch sử hoàn tác; ghi chú trên màn hình không bị lẫn với bảng. Chọn nền trắng, đen, ô ly hoặc dòng kẻ cho từng trang. Lưu bảng thành tệp .tklboard để mở lại và sửa tiếp; xuất trang hiện tại ra PNG hoặc toàn bộ các trang ra PDF. Sửa lỗi gõ chữ làm thanh công cụ bị che mất. Cập nhật biểu tượng TKL Pen mới.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.4.0.exe",
-      "installerSha256": "4B3D8AD7C451D34A474BF54F676E2719B394B8045CAB1F316D0C19DF6693410D",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen.exe",
-      "portableSha256": "9289C5273819F734A39BF420242EF706521BD7F6FBA06B279F3C234B01FA70E3"
-    },
-    "TKLPdfStudio": {
-      "appName": "TKLPdfStudio (TKL PDF)",
-      "latestVersion": "2.2.0",
-      "publishedAt": "2026-12-16",
-      "releaseNotes": "Bản cập nhật v2.2.0. ĐÃ SỬA: Che đen xóa hẳn nội dung mật khỏi tệp, kể cả khi trang đã chia đôi, nhân đôi, xoay, cắt lề hoặc đổi khổ, gồm cả ghi chú, ô biểu mẫu, liên kết và nhãn số đo. Lưu, xuất, in và ký đều dùng đúng nội dung đang thấy, có ghi chú và vùng che chưa lưu. Ghi chú chưa lưu đi theo đúng trang khi xoay, chia, xóa hoặc đổi chỗ trang, và được khôi phục khi máy tắt đột ngột. Tệp có mật khẩu giữ nguyên mật khẩu và quyền sau khi lưu. Xuất Excel đọc đúng số kiểu Việt và kiểu Anh, không còn biến 250,000 thành 250; xuất Word giữ đúng thứ tự chữ. Sửa chữ ký số cho tệp ký nhiều lần. Biểu tượng TKL PDF mới. CẦN LƯU Ý: (1) Che đen xóa cả ghi chú và hình vẽ chạm vùng che, kể cả khung bao quanh; hãy đọc số lượng trong hộp xác nhận trước khi đồng ý. (2) Khi xuất Excel, số không chắc được giữ ở dạng chữ và hàm cộng sẽ bỏ qua; luôn đối chiếu tổng với bản PDF. (3) Khối lượng ghi ba số lẻ bằng dấu chấm như 12.500, đứng cạnh giá như 1.078.000, có thể bị đọc thành 12500. (4) Sau khi che, xem lại bảng dấu trang: có tên có thể bị đổi thành [đã che], hoặc tên ở trang khác còn nhắc nội dung mật. (5) Bản vẽ rất dày đã chia đôi có thể mất khoảng một phút khi che; nên che trước, chia sau. (6) Tệp có mật khẩu phải gỡ mật khẩu rồi mới ký số được. NÊN LÀM LẠI TỪ TỆP GỐC: các tệp đã che bằng bản cũ sau khi chia đôi trang, hoặc có che số đo, vì có thể vẫn còn nội dung mật bên trong.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.2.0.exe",
-      "installerSha256": "AC5A5B6DDCF76440181AB37A6FDE12DFF8A678E2D4E19316B5ACDA13D0EFB2FA",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio.exe",
-      "portableSha256": "E7FC8EBA78DA678F15D96494469DBC304B4F58E346ACA8A059D71C46ED62E412"
-    },
-    "TKLOfficeStudio": {
-      "appName": "TKLOfficeStudio (TKL Office)",
-      "latestVersion": "2.0.1",
-      "publishedAt": "2026-11-23",
-      "releaseNotes": "Bản vá v2.0.1: Khắc phục triệt để lỗi hiển thị văn bản ẩn từ Google Dịch / HTML (như 'Không tải được hết các kết quả / Thử lại / Đang thử lại...') khi mở tệp Word (.docx) trong TKL Office. Bổ sung lọc chính xác các thuộc tính chữ ẩn OpenXML (w:vanish, w:webHidden, w:specVanish, cỡ chữ 0pt, kế thừa rStyle/pStyle/basedOn/docDefaults và dấu kết thúc đoạn ẩn), ẩn mã trường phức tạp/trường ẩn (XE/TC/TA/RD/PRIVATE), lọc chữ ẩn và Track Changes đã xóa ở Header/Footer/Comment/Footnote/Endnote, đồng thời giữ nguyên cấu trúc OpenXML gốc khi lưu không chỉnh sửa.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLOfficeStudio-Setup-v2.0.1.exe",
-      "installerSha256": "F142DB666EE7BA5B15A435CF3C468119BFC38105F57EDAAF196E5D64C2BA6399",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLOfficeStudio.exe",
-      "portableSha256": "734A1308EBE3B98719F4A3D658EE822F86906D46E8BD4D36AD9687F847F342EE"
-    },
-    "TKLWatermarkPro": {
-      "appName": "TKL Watermark Pro (TKL Mark)",
-      "latestVersion": "1.1.0",
-      "publishedAt": "2026-11-22",
-      "releaseNotes": "Bản cập nhật v1.1.0: Đồng bộ biểu tượng nhận diện thương hiệu TKL (khung bo trắng, logo TKL và nhãn góc WM màu cam hổ phách), rút gọn tên shortcut ngoài Desktop thành 'TKL Mark' hiển thị gọn 1 dòng, bổ sung hệ thống tự động cập nhật OTA tải nền an toàn (xác minh SHA-256, nút Hủy tải) và hộp thoại Giới thiệu & Thông tin bản quyền kèm Giấy phép Mã nguồn mở.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLWatermarkPro-Setup-v1.1.0.exe",
-      "installerSha256": "D6905B0135F1B6EAC10995C191F5DA9E265C8E6AC78B400E1D4C8305BDEE573A",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLWatermarkPro.exe",
-      "portableSha256": "B25E9D508270A17D9DCE16088A8F02D4AE8E4B1F2F4730B1ACE82E7D76D8B188"
-    },
-    "TKLLarkImageDownloader": {
-      "appName": "TKL Lark Image Downloader (TKL Lark)",
-      "latestVersion": "1.1.0",
-      "publishedAt": "2026-11-24",
-      "releaseNotes": "Bản cập nhật v1.1.0: Bổ sung tính năng tải video gốc (tin nhắn video, video nhúng bài viết Post, tệp video đính kèm .mp4/.mov/.mkv/.webm..., nhận diện định dạng qua magic bytes, tăng timeout tải tệp lớn lên 15 phút), giữ đầy đủ tính năng tải ảnh gốc từ nhóm Lark / Feishu, tự động đặt thư mục lưu theo tên nhóm, Resume chống trùng và cập nhật OTA qua GitHub HTTPS kèm xác minh SHA-256.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLLarkImageDownloader-Setup-v1.1.0.exe",
-      "installerSha256": "975FF7A5C2AC7F90D35C66EA70886D4BE7377A58875FFEB71E476C05909179D0",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLLarkImageDownloader.exe",
-      "portableSha256": "C6FFA6D90EB6FF38D098BD206A9287D8AABBE194266BC5A72CDA01C640465DF4"
-    },
-    "TKLMarkiMediaDownloader": {
-      "appName": "TKL Marki Media Downloader (TKL Marki)",
-      "latestVersion": "1.0.0",
-      "publishedAt": "2026-11-24",
-      "releaseNotes": "Phát hành v1.0.0: Công cụ tải toàn bộ ảnh & video gốc kèm metadata từ Marki (manage.markicam.com). Hỗ trợ đăng nhập trực tiếp qua Microsoft Edge WebView2 (kèm dự phòng dán Cookie/cURL và lưu mã hóa Windows DPAPI), tự động tải danh sách nhóm/thành viên/mẫu Watermark/Album DIY, lọc ngày/thành viên/watermark/Collage, tải song song 2–8 luồng có Resume chống trùng, xuất CSV metadata chuẩn Excel và tự động cập nhật OTA qua GitHub HTTPS kèm xác minh SHA-256.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLMarkiMediaDownloader-Setup-v1.0.0.exe",
-      "installerSha256": "D38CF0A3D321E27A6805A22875AB8D34F303EBE884F67CD46128533C23EF1CD3",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLMarkiMediaDownloader.exe",
-      "portableSha256": "406E539F7294320F38A6754CE9403B9FDF520A2A15046E38C94ABEFE7D21B5E7"
-    },
-    "TKLCamera": {
-      "appName": "TKL Camera (Android)",
-      "latestVersion": "1.7.0",
-      "publishedAt": "2026-12-15",
-      "releaseNotes": "Bản cập nhật v1.7.0 (Build 55): Sửa hướng chụp trên dấu và bản đồ nhỏ cho đúng hướng camera (dọc, ngang, camera trước). Đóng dấu ảnh cũ theo đúng ngày giờ và vị trí lưu trong ảnh, xem trước và sửa được giờ từng ảnh. Sửa lỗi giờ trên khung xem trước có lúc đứng yên. Cài mới sẽ vào dự án bạn chụp gần nhất. Hãy cài đè lên bản cũ, không gỡ ứng dụng trước.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
-      "apkSha256": "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
-      "installerSha256": "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
-      "rolloutPercent": 100
-    }
-  }
+    "schemaVersion":  1,
+    "generatedAt":  "2026-12-16T22:29:55.9540407+07:00",
+    "apps":  {
+                 "TKLScreenPen":  {
+                                      "appName":  "TKL Pen",
+                                      "latestVersion":  "1.4.0",
+                                      "publishedAt":  "2026-12-16",
+                                      "releaseNotes":  "Bản cập nhật v1.4.0: Thêm Bảng trắng nhiều trang. Mỗi trang giữ riêng nét vẽ, hình, chữ và lịch sử hoàn tác; ghi chú trên màn hình không bị lẫn với bảng. Chọn nền trắng, đen, ô ly hoặc dòng kẻ cho từng trang. Lưu bảng thành tệp .tklboard để mở lại và sửa tiếp; xuất trang hiện tại ra PNG hoặc toàn bộ các trang ra PDF. Sửa lỗi gõ chữ làm thanh công cụ bị che mất. Cập nhật biểu tượng TKL Pen mới.",
+                                      "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.4.0.exe",
+                                      "installerSha256":  "4B3D8AD7C451D34A474BF54F676E2719B394B8045CAB1F316D0C19DF6693410D",
+                                      "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen.exe",
+                                      "portableSha256":  "9289C5273819F734A39BF420242EF706521BD7F6FBA06B279F3C234B01FA70E3"
+                                  },
+                 "TKLPdfStudio":  {
+                                      "appName":  "TKLPdfStudio (TKL PDF)",
+                                      "latestVersion":  "2.2.0",
+                                      "publishedAt":  "2026-12-16",
+                                      "releaseNotes":  "Bản cập nhật v2.2.0. ĐÃ SỬA: Che đen xóa hẳn nội dung mật khỏi tệp, kể cả khi trang đã chia đôi, nhân đôi, xoay, cắt lề hoặc đổi khổ, gồm cả ghi chú, ô biểu mẫu, liên kết và nhãn số đo. Lưu, xuất, in và ký đều dùng đúng nội dung đang thấy, có ghi chú và vùng che chưa lưu. Ghi chú chưa lưu đi theo đúng trang khi xoay, chia, xóa hoặc đổi chỗ trang, và được khôi phục khi máy tắt đột ngột. Tệp có mật khẩu giữ nguyên mật khẩu và quyền sau khi lưu. Xuất Excel đọc đúng số kiểu Việt và kiểu Anh, không còn biến 250,000 thành 250; xuất Word giữ đúng thứ tự chữ. Sửa chữ ký số cho tệp ký nhiều lần. Biểu tượng TKL PDF mới. CẦN LƯU Ý: (1) Che đen xóa cả ghi chú và hình vẽ chạm vùng che, kể cả khung bao quanh; hãy đọc số lượng trong hộp xác nhận trước khi đồng ý. (2) Khi xuất Excel, số không chắc được giữ ở dạng chữ và hàm cộng sẽ bỏ qua; luôn đối chiếu tổng với bản PDF. (3) Khối lượng ghi ba số lẻ bằng dấu chấm như 12.500, đứng cạnh giá như 1.078.000, có thể bị đọc thành 12500. (4) Sau khi che, xem lại bảng dấu trang: có tên có thể bị đổi thành [đã che], hoặc tên ở trang khác còn nhắc nội dung mật. (5) Bản vẽ rất dày đã chia đôi có thể mất khoảng một phút khi che; nên che trước, chia sau. (6) Tệp có mật khẩu phải gỡ mật khẩu rồi mới ký số được. NÊN LÀM LẠI TỪ TỆP GỐC: các tệp đã che bằng bản cũ sau khi chia đôi trang, hoặc có che số đo, vì có thể vẫn còn nội dung mật bên trong.",
+                                      "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.2.0.exe",
+                                      "installerSha256":  "AC5A5B6DDCF76440181AB37A6FDE12DFF8A678E2D4E19316B5ACDA13D0EFB2FA",
+                                      "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio.exe",
+                                      "portableSha256":  "E7FC8EBA78DA678F15D96494469DBC304B4F58E346ACA8A059D71C46ED62E412"
+                                  },
+                 "TKLOfficeStudio":  {
+                                         "appName":  "TKLOfficeStudio (TKL Office)",
+                                         "latestVersion":  "2.1.0",
+                                         "publishedAt":  "2026-12-16",
+                                         "releaseNotes":  "Bản cập nhật v2.1.0: giữ nguyên dữ liệu khi mở và lưu Word, Excel, PowerPoint. ĐÃ SỬA. Excel: sắp xếp, lọc trùng và tổng phụ không còn kéo hàng tiêu đề vào dữ liệu hay làm sai công thức; chèn, xóa hàng cột giữ đúng công thức, tên vùng, biểu đồ, vùng in và bảng Pivot; đọc đúng số kiểu Việt Nam; tệp CSV mơ hồ hoặc không chứa được hết nội dung thì hỏi trước; chèn tổng phụ nhanh hơn nhiều. Word: khi lưu chỉ thay phần vừa sửa, phần còn lại của tệp gốc giữ nguyên; Thay tất cả thay đúng chỗ và không treo. PowerPoint: khi lưu chỉ thay hình vừa sửa; nội dung app chưa vẽ được hiện bằng khung giữ chỗ, và app hỏi trước khi trình chiếu hoặc xuất PDF. App không ghi đè âm thầm lên tệp .xls, PDF hay tệp người khác vừa sửa. THAY ĐỔI. Số gõ vào được hiểu theo kiểu Việt Nam: 1.250 là một nghìn hai trăm năm mươi; đổi được trong Tùy chọn. Tệp .xls, .xlsb, .ppt, .odt, .ods và PDF phải lưu thành tệp mới. Tạm ẩn 5 chức năng cho kết quả chưa đúng: Stocks/Geography, Solver, macro Excel, dịch slide và chữ ký số PowerPoint. CẦN LƯU Ý KHI DÙNG EXCEL. (1) Chọn một phần bảng rồi sắp xếp hoặc bỏ trùng thì app hỏi; chọn Có để xử lý cả bảng. (2) LỖI ĐÃ BIẾT: bảng phụ nhỏ cách bảng chính một cột trống, như bảng VAT hay hệ số, có thể bị coi là cùng bảng. Khi sắp xếp, nếu app hỏi gộp cả bảng phụ thì chọn Không. Khi chèn tổng phụ từ một ô, app không hỏi và có thể cộng nhầm cột của bảng phụ thay vì cột Thành tiền; hãy quét chọn đúng bảng chính trước khi chèn, nếu lỡ thì hoàn tác. (3) App từ chối khi không chắc hàng tiêu đề, hoặc khi dòng tổng chỉ lấy một phần bảng. Hãy quét từ hàng tiêu đề đến hàng dữ liệu cuối rồi làm lại. (4) Nếu trang khác lấy số từ một ô trong bảng, ví dụ =DT!E5, app hỏi trước, vì sau khi sắp ô đó chứa số của hạng mục khác. (5) Dòng tổng gõ số tay và dòng mục như I. Phần ngầm vẫn bị sắp lẫn với dữ liệu, giống Excel. Nên dùng công thức tổng, hoặc chừa một hàng trống. (6) Bấm một ô thì app chỉ sắp đến hàng trống gần nhất. (7) Số thứ tự dạng =A5+1 giữ nguyên 1, 2, 3 theo vị trí. (8) Sau khi chèn tổng phụ, dòng tổng dùng SUM sẽ cộng cả tổng phụ; nên đổi sang SUBTOTAL(9,...). (9) SUBTOTAL và AGGREGATE nay bỏ qua tổng phụ lồng nhau như Excel, nên tệp cũ có thể hiện số khác bản 2.0.1. (10) Công thức INDIRECT, OFFSET lấy một phần bảng sẽ đổi kết quả sau khi sắp, giống Excel. (11) Tệp có UNIQUE, FILTER, SORT, TRANSPOSE: nên chèn, xóa hàng trong Excel. (12) Tên vùng có sẵn trong tệp có thể hiện #NAME? trong app, nhưng địa chỉ vẫn giữ đúng khi lưu.",
+                                         "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLOfficeStudio-Setup-v2.1.0.exe",
+                                         "installerSha256":  "0448A57427AEBDBFF370E6ECC9357330FC5E0DC8B7C90E7AE7EA71486BEE686F",
+                                         "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLOfficeStudio.exe",
+                                         "portableSha256":  "D14F1C44271C866D685A79A52F2C029D6C9368326BC2717CA13F99637F34C040"
+                                     },
+                 "TKLWatermarkPro":  {
+                                         "appName":  "TKL Watermark Pro (TKL Mark)",
+                                         "latestVersion":  "1.1.0",
+                                         "publishedAt":  "2026-11-22",
+                                         "releaseNotes":  "Bản cập nhật v1.1.0: Đồng bộ biểu tượng nhận diện thương hiệu TKL (khung bo trắng, logo TKL và nhãn góc WM màu cam hổ phách), rút gọn tên shortcut ngoài Desktop thành \u0027TKL Mark\u0027 hiển thị gọn 1 dòng, bổ sung hệ thống tự động cập nhật OTA tải nền an toàn (xác minh SHA-256, nút Hủy tải) và hộp thoại Giới thiệu \u0026 Thông tin bản quyền kèm Giấy phép Mã nguồn mở.",
+                                         "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLWatermarkPro-Setup-v1.1.0.exe",
+                                         "installerSha256":  "D6905B0135F1B6EAC10995C191F5DA9E265C8E6AC78B400E1D4C8305BDEE573A",
+                                         "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLWatermarkPro.exe",
+                                         "portableSha256":  "B25E9D508270A17D9DCE16088A8F02D4AE8E4B1F2F4730B1ACE82E7D76D8B188"
+                                     },
+                 "TKLLarkImageDownloader":  {
+                                                "appName":  "TKL Lark Image Downloader (TKL Lark)",
+                                                "latestVersion":  "1.1.0",
+                                                "publishedAt":  "2026-11-24",
+                                                "releaseNotes":  "Bản cập nhật v1.1.0: Bổ sung tính năng tải video gốc (tin nhắn video, video nhúng bài viết Post, tệp video đính kèm .mp4/.mov/.mkv/.webm..., nhận diện định dạng qua magic bytes, tăng timeout tải tệp lớn lên 15 phút), giữ đầy đủ tính năng tải ảnh gốc từ nhóm Lark / Feishu, tự động đặt thư mục lưu theo tên nhóm, Resume chống trùng và cập nhật OTA qua GitHub HTTPS kèm xác minh SHA-256.",
+                                                "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLLarkImageDownloader-Setup-v1.1.0.exe",
+                                                "installerSha256":  "975FF7A5C2AC7F90D35C66EA70886D4BE7377A58875FFEB71E476C05909179D0",
+                                                "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLLarkImageDownloader.exe",
+                                                "portableSha256":  "C6FFA6D90EB6FF38D098BD206A9287D8AABBE194266BC5A72CDA01C640465DF4"
+                                            },
+                 "TKLMarkiMediaDownloader":  {
+                                                 "appName":  "TKL Marki Media Downloader (TKL Marki)",
+                                                 "latestVersion":  "1.0.0",
+                                                 "publishedAt":  "2026-11-24",
+                                                 "releaseNotes":  "Phát hành v1.0.0: Công cụ tải toàn bộ ảnh \u0026 video gốc kèm metadata từ Marki (manage.markicam.com). Hỗ trợ đăng nhập trực tiếp qua Microsoft Edge WebView2 (kèm dự phòng dán Cookie/cURL và lưu mã hóa Windows DPAPI), tự động tải danh sách nhóm/thành viên/mẫu Watermark/Album DIY, lọc ngày/thành viên/watermark/Collage, tải song song 2–8 luồng có Resume chống trùng, xuất CSV metadata chuẩn Excel và tự động cập nhật OTA qua GitHub HTTPS kèm xác minh SHA-256.",
+                                                 "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLMarkiMediaDownloader-Setup-v1.0.0.exe",
+                                                 "installerSha256":  "D38CF0A3D321E27A6805A22875AB8D34F303EBE884F67CD46128533C23EF1CD3",
+                                                 "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLMarkiMediaDownloader.exe",
+                                                 "portableSha256":  "406E539F7294320F38A6754CE9403B9FDF520A2A15046E38C94ABEFE7D21B5E7"
+                                             },
+                 "TKLCamera":  {
+                                   "appName":  "TKL Camera (Android)",
+                                   "latestVersion":  "1.7.0",
+                                   "publishedAt":  "2026-12-15",
+                                   "releaseNotes":  "Bản cập nhật v1.7.0 (Build 55): Sửa hướng chụp trên dấu và bản đồ nhỏ cho đúng hướng camera (dọc, ngang, camera trước). Đóng dấu ảnh cũ theo đúng ngày giờ và vị trí lưu trong ảnh, xem trước và sửa được giờ từng ảnh. Sửa lỗi giờ trên khung xem trước có lúc đứng yên. Cài mới sẽ vào dự án bạn chụp gần nhất. Hãy cài đè lên bản cũ, không gỡ ứng dụng trước.",
+                                   "apkUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
+                                   "apkSha256":  "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
+                                   "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
+                                   "installerSha256":  "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
+                                   "rolloutPercent":  100
+                               }
+             }
 }
