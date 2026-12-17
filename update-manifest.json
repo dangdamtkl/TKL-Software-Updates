@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-17T14:27:07.9984344+07:00",
+    "generatedAt":  "2026-12-17T16:42:22.5867971+07:00",
     "apps":  {
                  "TKLScreenPen":  {
                                       "appName":  "TKL Pen",
@@ -14,13 +14,13 @@
                                   },
                  "TKLPdfStudio":  {
                                       "appName":  "TKLPdfStudio (TKL PDF)",
-                                      "latestVersion":  "2.2.0",
-                                      "publishedAt":  "2026-12-16",
-                                      "releaseNotes":  "Bản cập nhật v2.2.0. ĐÃ SỬA: Che đen xóa hẳn nội dung mật khỏi tệp, kể cả khi trang đã chia đôi, nhân đôi, xoay, cắt lề hoặc đổi khổ, gồm cả ghi chú, ô biểu mẫu, liên kết và nhãn số đo. Lưu, xuất, in và ký đều dùng đúng nội dung đang thấy, có ghi chú và vùng che chưa lưu. Ghi chú chưa lưu đi theo đúng trang khi xoay, chia, xóa hoặc đổi chỗ trang, và được khôi phục khi máy tắt đột ngột. Tệp có mật khẩu giữ nguyên mật khẩu và quyền sau khi lưu. Xuất Excel đọc đúng số kiểu Việt và kiểu Anh, không còn biến 250,000 thành 250; xuất Word giữ đúng thứ tự chữ. Sửa chữ ký số cho tệp ký nhiều lần. Biểu tượng TKL PDF mới. CẦN LƯU Ý: (1) Che đen xóa cả ghi chú và hình vẽ chạm vùng che, kể cả khung bao quanh; hãy đọc số lượng trong hộp xác nhận trước khi đồng ý. (2) Khi xuất Excel, số không chắc được giữ ở dạng chữ và hàm cộng sẽ bỏ qua; luôn đối chiếu tổng với bản PDF. (3) Khối lượng ghi ba số lẻ bằng dấu chấm như 12.500, đứng cạnh giá như 1.078.000, có thể bị đọc thành 12500. (4) Sau khi che, xem lại bảng dấu trang: có tên có thể bị đổi thành [đã che], hoặc tên ở trang khác còn nhắc nội dung mật. (5) Bản vẽ rất dày đã chia đôi có thể mất khoảng một phút khi che; nên che trước, chia sau. (6) Tệp có mật khẩu phải gỡ mật khẩu rồi mới ký số được. NÊN LÀM LẠI TỪ TỆP GỐC: các tệp đã che bằng bản cũ sau khi chia đôi trang, hoặc có che số đo, vì có thể vẫn còn nội dung mật bên trong.",
-                                      "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.2.0.exe",
-                                      "installerSha256":  "AC5A5B6DDCF76440181AB37A6FDE12DFF8A678E2D4E19316B5ACDA13D0EFB2FA",
-                                      "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio.exe",
-                                      "portableSha256":  "E7FC8EBA78DA678F15D96494469DBC304B4F58E346ACA8A059D71C46ED62E412"
+                                      "latestVersion":  "2.2.1",
+                                      "publishedAt":  "2026-12-17",
+                                      "releaseNotes":  "Bản cập nhật v2.2.1. ĐÃ SỬA KHI XUẤT BẢNG PDF SANG EXCEL. Khối lượng ghi ba số lẻ bằng dấu chấm, như 12.500 (tức 12,5), không còn bị đọc thành 12500 khi bảng có đơn giá và thành tiền để đối chiếu; áp dụng cả khi có nhiều cột đơn giá vật liệu, nhân công, máy, hoặc tên cột xuống nhiều dòng. Sau khi xuất, app hiện danh sách đầy đủ các ô cần kiểm, cả khi xuất hàng loạt. LƯU Ý KHI XUẤT BẢNG PDF SANG EXCEL. Số viết kiểu 12.500 có thể là mười hai nghìn rưỡi hoặc 12,5. TKL PDF dùng đơn giá và thành tiền trong bảng để phân biệt. Ô nào chưa chắc, hoặc đọc khác cách thông thường, được tô vàng và liệt kê sau khi xuất. Ô giữ nguyên dạng chữ sẽ không được tính trong hàm cộng cho tới khi bạn sửa. Trong các bảng sau, app chưa phân biệt được và có thể đọc 12,5 thành 12500 mà không báo, giống các bản trước. Nếu khối lượng có ba số lẻ viết bằng dấu chấm, hãy kiểm lại cột khối lượng: (1) Bảng chỉ có khối lượng, không có đơn giá và thành tiền. (2) Bảng ghi thành tiền riêng cho vật liệu, nhân công mà không có đơn giá. (3) Bảng có thuế, giảm giá hoặc chi phí chung mà chỉ có một hàng. (4) Bảng không có dòng tiêu đề, hoặc cột đơn giá có tên lạ, ví dụ \u0027Hao phí khác\u0027, \u0027Thợ\u0027. (5) Bảng có dòng chữ nằm sát phía trên và vắt qua cột đơn giá, ví dụ \u0027Giá trị hợp đồng: ... đồng\u0027. (6) Bảng không có đường kẻ, các cột sát nhau làm nhiều số dính vào một ô. Nếu thành tiền tính bằng nghìn đồng, hãy ghi \u0027(1000đ)\u0027 ở tiêu đề. Nếu không ghi, hoặc ghi là \u0027(đ)\u0027, app có thể giữ khối lượng ở dạng chữ hoặc đọc 12.500 thành 12,5. Các ô đó đều được tô vàng để bạn kiểm. Tệp CSV không tô màu được.",
+                                      "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.2.1.exe",
+                                      "installerSha256":  "54A02973536EE63265E42E3D3E2FE8494BA9CF4D5F5A3E150F1B25FB94C9C0FE",
+                                      "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-v2.2.1.exe",
+                                      "portableSha256":  "6D807A30032C96FA8287FEFED7ADF6AE6E901429CC56473B901B0E84C4F26366"
                                   },
                  "TKLOfficeStudio":  {
                                          "appName":  "TKLOfficeStudio (TKL Office)",
