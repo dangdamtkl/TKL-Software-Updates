@@ -1,77 +1,77 @@
 {
-    "schemaVersion":  1,
-    "generatedAt":  "2026-12-17T20:50:01.4173713+07:00",
-    "apps":  {
-                 "TKLScreenPen":  {
-                                      "appName":  "TKL Pen",
-                                      "latestVersion":  "1.4.1",
-                                      "publishedAt":  "2026-12-17",
-                                      "releaseNotes":  "Bản cập nhật v1.4.1: Sửa lỗi không sao chép được ảnh chụp màn hình vào Clipboard, báo \u0027Not enough memory resources\u0027 (0x80070008), khi ứng dụng khác dùng cạn tài nguyên Clipboard của Windows. Khi gặp tình trạng này, TKL Pen tự chuyển sang cách sao chép dự phòng. Thông báo lỗi nay gợi ý lưu ảnh ra tệp. Từ bản 1.4 có thêm Bảng trắng nhiều trang, lưu và mở lại được, xuất PNG và PDF.",
-                                      "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.4.1.exe",
-                                      "installerSha256":  "7CC44D5A216B2D14865DEA3C25761DEFBB8D892ED9336688CC2F56D8C147EBF1",
-                                      "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-v1.4.1.exe",
-                                      "portableSha256":  "96C14E7CC1633DFC4DD035C2B2BF282B74F01C539642924C1C60C830DD595F50"
-                                  },
-                 "TKLPdfStudio":  {
-                                      "appName":  "TKLPdfStudio (TKL PDF)",
-                                      "latestVersion":  "2.2.1",
-                                      "publishedAt":  "2026-12-17",
-                                      "releaseNotes":  "Bản cập nhật v2.2.1. ĐÃ SỬA KHI XUẤT BẢNG PDF SANG EXCEL. Khối lượng ghi ba số lẻ bằng dấu chấm, như 12.500 (tức 12,5), không còn bị đọc thành 12500 khi bảng có đơn giá và thành tiền để đối chiếu; áp dụng cả khi có nhiều cột đơn giá vật liệu, nhân công, máy, hoặc tên cột xuống nhiều dòng. Sau khi xuất, app hiện danh sách đầy đủ các ô cần kiểm, cả khi xuất hàng loạt. LƯU Ý KHI XUẤT BẢNG PDF SANG EXCEL. Số viết kiểu 12.500 có thể là mười hai nghìn rưỡi hoặc 12,5. TKL PDF dùng đơn giá và thành tiền trong bảng để phân biệt. Ô nào chưa chắc, hoặc đọc khác cách thông thường, được tô vàng và liệt kê sau khi xuất. Ô giữ nguyên dạng chữ sẽ không được tính trong hàm cộng cho tới khi bạn sửa. Trong các bảng sau, app chưa phân biệt được và có thể đọc 12,5 thành 12500 mà không báo, giống các bản trước. Nếu khối lượng có ba số lẻ viết bằng dấu chấm, hãy kiểm lại cột khối lượng: (1) Bảng chỉ có khối lượng, không có đơn giá và thành tiền. (2) Bảng ghi thành tiền riêng cho vật liệu, nhân công mà không có đơn giá. (3) Bảng có thuế, giảm giá hoặc chi phí chung mà chỉ có một hàng. (4) Bảng không có dòng tiêu đề, hoặc cột đơn giá có tên lạ, ví dụ \u0027Hao phí khác\u0027, \u0027Thợ\u0027. (5) Bảng có dòng chữ nằm sát phía trên và vắt qua cột đơn giá, ví dụ \u0027Giá trị hợp đồng: ... đồng\u0027. (6) Bảng không có đường kẻ, các cột sát nhau làm nhiều số dính vào một ô. Nếu thành tiền tính bằng nghìn đồng, hãy ghi \u0027(1000đ)\u0027 ở tiêu đề. Nếu không ghi, hoặc ghi là \u0027(đ)\u0027, app có thể giữ khối lượng ở dạng chữ hoặc đọc 12.500 thành 12,5. Các ô đó đều được tô vàng để bạn kiểm. Tệp CSV không tô màu được.",
-                                      "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.2.1.exe",
-                                      "installerSha256":  "54A02973536EE63265E42E3D3E2FE8494BA9CF4D5F5A3E150F1B25FB94C9C0FE",
-                                      "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-v2.2.1.exe",
-                                      "portableSha256":  "6D807A30032C96FA8287FEFED7ADF6AE6E901429CC56473B901B0E84C4F26366"
-                                  },
-                 "TKLOfficeStudio":  {
-                                         "appName":  "TKLOfficeStudio (TKL Office)",
-                                         "latestVersion":  "2.2.2",
-                                         "publishedAt":  "2026-12-17",
-                                         "releaseNotes":  "Bản cập nhật v2.2.2. ĐÃ SỬA. Tệp .txt, .csv tiếng Việt mã cũ: hiện đúng dấu với mã Windows-1258; mã khác hoặc tệp hỏng thì app không ghi đè mà yêu cầu lưu thành tệp khác. Word: thêm danh sách, đầu trang, chân trang hoặc chú thích vào tệp .docx chưa có các phần đó thì lưu đủ; bản 2.2.0 và 2.2.1 để các phần này trống nên Word có thể báo tệp hỏng, hãy mở tệp đó bằng bản này rồi lưu lại. Word: cắt, chép hộp chữ, biểu đồ, chú thích rồi dán được chỗ khác, cả sang tài liệu khác. Excel: bảng có dòng tổng xóa hàng vẫn lưu được; ô tổng không còn hiện #NAME?; xóa hết hàng của một bảng rồi gõ tiếp thì lưu được bình thường. PowerPoint: chữ dài hơn khung không còn bị cắt sau khi lưu. Mọi loại tệp: nếu người khác thay tệp trong lúc app đang lưu, app dừng lại và hỏi trước khi ghi đè. MỚI TỪ BẢN 2.2. Thanh lệnh: biểu tượng mới, chữ rõ hơn, vừa màn hình nhỏ; chọn bảng, ảnh hay biểu đồ thì hiện thẻ lệnh tương ứng; nhấn Alt+Q để tìm lệnh (gõ không dấu cũng được); nhấn Alt để xem phím tắt. Word: hiện đúng viền bảng, hộp chữ và biểu đồ; PDF có đủ đầu trang, chân trang, số thứ tự; xóa ảnh rồi Hoàn tác thì lấy lại được ảnh. PowerPoint: hiện biểu đồ cột, thanh, đường, tròn và vẽ hình khối đúng hơn, cả khi trình chiếu và xuất PDF. Excel: tệp lớn lưu không còn làm đứng app; dùng được tên vùng, bảng, danh sách chọn và khóa trang có sẵn trong tệp. Mật khẩu: tệp được khóa theo chuẩn Office. ĐÃ SỬA. Tổng phụ cộng đúng bảng chính, chạy lại thì thay dòng cũ thay vì chèn thêm; app báo khi có công thức vòng; app hỏi trước khi PDF từ Word bị thiếu nội dung. GIỚI HẠN. (1) Tệp đặt mật khẩu mới thử với ONLYOFFICE, chưa thử với Microsoft Office thật, nên hãy giữ một bản không khóa. Máy còn dùng bản 2.1.0 không mở được tệp khóa bằng bản này. Chưa mở được tệp .doc, .xls, .ppt cũ có mật khẩu. (2) PowerPoint: một số loại biểu đồ, như miền, vành khuyên, phân tán, 3D, vẫn là khung giữ chỗ. (3) Word: chưa kéo thả được vùng có hộp chữ, biểu đồ, chú thích; hãy dùng Cắt và Dán. Cắt hoặc chép hộp chữ, biểu đồ, chú thích thì phải dán trước khi đóng app. Lưu tệp Word nhiều lần thì chữ đã xóa ở đầu trang vẫn có thể còn trong dữ liệu ẩn của tệp; hãy cẩn thận khi gửi tệp nhạy cảm ra ngoài. (4) Tệp .txt, .csv mã TCVN3 hoặc VNI vẫn hiện sai dấu; tệp gốc không bị đổi. (5) Vẫn tạm ẩn: Stocks/Geography, Solver, macro Excel, dịch slide và chữ ký số PowerPoint. LƯU Ý KHI SẮP XẾP, BỎ TRÙNG, CHÈN TỔNG PHỤ TRONG EXCEL. (1) Nếu mới chọn một phần bảng, app sẽ hỏi; chọn Có để xử lý cả bảng. (2) Nếu cạnh bảng có bảng phụ như VAT hay hệ số, app sẽ hỏi; chọn Không để giữ nguyên bảng phụ. (3) Nếu app từ chối vì không rõ hàng tiêu đề hoặc công thức tổng chỉ lấy một phần bảng, hãy quét từ hàng tiêu đề đến hàng dữ liệu cuối rồi làm lại. (4) Nếu nơi khác lấy số từ một ô trong bảng, ví dụ =DT!E5, app hỏi trước, vì sau khi sắp ô đó chứa số của hạng mục khác. (5) Dòng tổng gõ số tay và dòng mục như I. Phần ngầm vẫn bị sắp lẫn với dữ liệu, giống Excel. Nên dùng công thức tổng, hoặc chừa một hàng trống. (6) Bấm một ô thì app chỉ sắp đến hàng trống gần nhất và báo phần chưa sắp. (7) Số thứ tự dạng =A5+1 giữ nguyên 1, 2, 3 theo vị trí. (8) Sau khi chèn tổng phụ, ô tổng dùng SUM sẽ cộng cả tổng phụ; app báo các ô đổi số, nên đổi sang SUBTOTAL(9,...). (9) SUBTOTAL và AGGREGATE bỏ qua tổng phụ lồng nhau như Excel, nên tệp cũ có thể hiện số khác bản 2.0.1. (10) Công thức INDIRECT, OFFSET lấy một phần bảng sẽ đổi kết quả sau khi sắp, giống Excel. (11) Tệp có UNIQUE, FILTER, SORT, TRANSPOSE: nên chèn, xóa hàng trong Excel.",
-                                         "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLOfficeStudio-Setup-v2.2.2.exe",
-                                         "installerSha256":  "E868562C0CA0721874B777130BC15F42DEE0F552D23E1E2E9F5F36AA07438A5D",
-                                         "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLOfficeStudio-v2.2.2.exe",
-                                         "portableSha256":  "59628EA0B7F61B8536C10AD3D5A25EA24DB48DA0C61F57F523A4EFE5D70206AB"
-                                     },
-                 "TKLWatermarkPro":  {
-                                         "appName":  "TKL Watermark Pro (TKL Mark)",
-                                         "latestVersion":  "1.1.0",
-                                         "publishedAt":  "2026-11-22",
-                                         "releaseNotes":  "Bản cập nhật v1.1.0: Đồng bộ biểu tượng nhận diện thương hiệu TKL (khung bo trắng, logo TKL và nhãn góc WM màu cam hổ phách), rút gọn tên shortcut ngoài Desktop thành \u0027TKL Mark\u0027 hiển thị gọn 1 dòng, bổ sung hệ thống tự động cập nhật OTA tải nền an toàn (xác minh SHA-256, nút Hủy tải) và hộp thoại Giới thiệu \u0026 Thông tin bản quyền kèm Giấy phép Mã nguồn mở.",
-                                         "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLWatermarkPro-Setup-v1.1.0.exe",
-                                         "installerSha256":  "D6905B0135F1B6EAC10995C191F5DA9E265C8E6AC78B400E1D4C8305BDEE573A",
-                                         "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLWatermarkPro.exe",
-                                         "portableSha256":  "B25E9D508270A17D9DCE16088A8F02D4AE8E4B1F2F4730B1ACE82E7D76D8B188"
-                                     },
-                 "TKLLarkImageDownloader":  {
-                                                "appName":  "TKL Lark Image Downloader (TKL Lark)",
-                                                "latestVersion":  "1.1.0",
-                                                "publishedAt":  "2026-11-24",
-                                                "releaseNotes":  "Bản cập nhật v1.1.0: Bổ sung tính năng tải video gốc (tin nhắn video, video nhúng bài viết Post, tệp video đính kèm .mp4/.mov/.mkv/.webm..., nhận diện định dạng qua magic bytes, tăng timeout tải tệp lớn lên 15 phút), giữ đầy đủ tính năng tải ảnh gốc từ nhóm Lark / Feishu, tự động đặt thư mục lưu theo tên nhóm, Resume chống trùng và cập nhật OTA qua GitHub HTTPS kèm xác minh SHA-256.",
-                                                "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLLarkImageDownloader-Setup-v1.1.0.exe",
-                                                "installerSha256":  "975FF7A5C2AC7F90D35C66EA70886D4BE7377A58875FFEB71E476C05909179D0",
-                                                "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLLarkImageDownloader.exe",
-                                                "portableSha256":  "C6FFA6D90EB6FF38D098BD206A9287D8AABBE194266BC5A72CDA01C640465DF4"
-                                            },
-                 "TKLMarkiMediaDownloader":  {
-                                                 "appName":  "TKL Marki Media Downloader (TKL Marki)",
-                                                 "latestVersion":  "1.0.0",
-                                                 "publishedAt":  "2026-11-24",
-                                                 "releaseNotes":  "Phát hành v1.0.0: Công cụ tải toàn bộ ảnh \u0026 video gốc kèm metadata từ Marki (manage.markicam.com). Hỗ trợ đăng nhập trực tiếp qua Microsoft Edge WebView2 (kèm dự phòng dán Cookie/cURL và lưu mã hóa Windows DPAPI), tự động tải danh sách nhóm/thành viên/mẫu Watermark/Album DIY, lọc ngày/thành viên/watermark/Collage, tải song song 2–8 luồng có Resume chống trùng, xuất CSV metadata chuẩn Excel và tự động cập nhật OTA qua GitHub HTTPS kèm xác minh SHA-256.",
-                                                 "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLMarkiMediaDownloader-Setup-v1.0.0.exe",
-                                                 "installerSha256":  "D38CF0A3D321E27A6805A22875AB8D34F303EBE884F67CD46128533C23EF1CD3",
-                                                 "portableExeUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLMarkiMediaDownloader.exe",
-                                                 "portableSha256":  "406E539F7294320F38A6754CE9403B9FDF520A2A15046E38C94ABEFE7D21B5E7"
-                                             },
-                 "TKLCamera":  {
-                                   "appName":  "TKL Camera (Android)",
-                                   "latestVersion":  "1.7.0",
-                                   "publishedAt":  "2026-12-15",
-                                   "releaseNotes":  "Bản cập nhật v1.7.0 (Build 55): Sửa hướng chụp trên dấu và bản đồ nhỏ cho đúng hướng camera (dọc, ngang, camera trước). Đóng dấu ảnh cũ theo đúng ngày giờ và vị trí lưu trong ảnh, xem trước và sửa được giờ từng ảnh. Sửa lỗi giờ trên khung xem trước có lúc đứng yên. Cài mới sẽ vào dự án bạn chụp gần nhất. Hãy cài đè lên bản cũ, không gỡ ứng dụng trước.",
-                                   "apkUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
-                                   "apkSha256":  "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
-                                   "installerUrl":  "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
-                                   "installerSha256":  "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
-                                   "rolloutPercent":  100
-                               }
-             }
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T21:33:09.0175202+07:00",
+  "apps": {
+    "TKLScreenPen": {
+      "appName": "TKL Pen",
+      "latestVersion": "1.4.1",
+      "publishedAt": "2026-12-17",
+      "releaseNotes": "Bản cập nhật v1.4.1: Sửa lỗi không sao chép được ảnh chụp màn hình vào Clipboard, báo 'Not enough memory resources' (0x80070008), khi ứng dụng khác dùng cạn tài nguyên Clipboard của Windows. Khi gặp tình trạng này, TKL Pen tự chuyển sang cách sao chép dự phòng. Thông báo lỗi nay gợi ý lưu ảnh ra tệp. Từ bản 1.4 có thêm Bảng trắng nhiều trang, lưu và mở lại được, xuất PNG và PDF.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.4.1.exe",
+      "installerSha256": "7CC44D5A216B2D14865DEA3C25761DEFBB8D892ED9336688CC2F56D8C147EBF1",
+      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-v1.4.1.exe",
+      "portableSha256": "96C14E7CC1633DFC4DD035C2B2BF282B74F01C539642924C1C60C830DD595F50"
+    },
+    "TKLPdfStudio": {
+      "appName": "TKLPdfStudio (TKL PDF)",
+      "latestVersion": "2.2.1",
+      "publishedAt": "2026-12-17",
+      "releaseNotes": "Bản cập nhật v2.2.1. ĐÃ SỬA KHI XUẤT BẢNG PDF SANG EXCEL. Khối lượng ghi ba số lẻ bằng dấu chấm, như 12.500 (tức 12,5), không còn bị đọc thành 12500 khi bảng có đơn giá và thành tiền để đối chiếu; áp dụng cả khi có nhiều cột đơn giá vật liệu, nhân công, máy, hoặc tên cột xuống nhiều dòng. Sau khi xuất, app hiện danh sách đầy đủ các ô cần kiểm, cả khi xuất hàng loạt. LƯU Ý KHI XUẤT BẢNG PDF SANG EXCEL. Số viết kiểu 12.500 có thể là mười hai nghìn rưỡi hoặc 12,5. TKL PDF dùng đơn giá và thành tiền trong bảng để phân biệt. Ô nào chưa chắc, hoặc đọc khác cách thông thường, được tô vàng và liệt kê sau khi xuất. Ô giữ nguyên dạng chữ sẽ không được tính trong hàm cộng cho tới khi bạn sửa. Trong các bảng sau, app chưa phân biệt được và có thể đọc 12,5 thành 12500 mà không báo, giống các bản trước. Nếu khối lượng có ba số lẻ viết bằng dấu chấm, hãy kiểm lại cột khối lượng: (1) Bảng chỉ có khối lượng, không có đơn giá và thành tiền. (2) Bảng ghi thành tiền riêng cho vật liệu, nhân công mà không có đơn giá. (3) Bảng có thuế, giảm giá hoặc chi phí chung mà chỉ có một hàng. (4) Bảng không có dòng tiêu đề, hoặc cột đơn giá có tên lạ, ví dụ 'Hao phí khác', 'Thợ'. (5) Bảng có dòng chữ nằm sát phía trên và vắt qua cột đơn giá, ví dụ 'Giá trị hợp đồng: ... đồng'. (6) Bảng không có đường kẻ, các cột sát nhau làm nhiều số dính vào một ô. Nếu thành tiền tính bằng nghìn đồng, hãy ghi '(1000đ)' ở tiêu đề. Nếu không ghi, hoặc ghi là '(đ)', app có thể giữ khối lượng ở dạng chữ hoặc đọc 12.500 thành 12,5. Các ô đó đều được tô vàng để bạn kiểm. Tệp CSV không tô màu được.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.2.1.exe",
+      "installerSha256": "54A02973536EE63265E42E3D3E2FE8494BA9CF4D5F5A3E150F1B25FB94C9C0FE",
+      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-v2.2.1.exe",
+      "portableSha256": "6D807A30032C96FA8287FEFED7ADF6AE6E901429CC56473B901B0E84C4F26366"
+    },
+    "TKLOfficeStudio": {
+      "appName": "TKLOfficeStudio (TKL Office)",
+      "latestVersion": "2.2.3",
+      "publishedAt": "2026-12-18",
+      "releaseNotes": "Bản cập nhật v2.2.3. ĐÃ SỬA. Word, Excel, PowerPoint: lưu tệp nhiều lần không còn để lại bản dữ liệu ẩn cũ trong tệp, nên tệp không phình dần và chữ đã xóa ở đầu trang, chân trang, bình luận của Word không còn đọc được trong tệp. Tệp đã lưu bằng bản cũ được dọn ở lần lưu tiếp theo; tệp nhạy cảm đã gửi đi trước đây nên mở bằng bản này, sửa một chỗ bất kỳ, lưu lại rồi mới gửi lại. Excel: xóa ô ở dòng tổng của bảng rồi lưu thì trong tệp cũng trống, không còn giá trị cũ. TỪ BẢN 2.2.2. Tệp .txt, .csv tiếng Việt mã cũ: hiện đúng dấu với mã Windows-1258; mã khác hoặc tệp hỏng thì app không ghi đè mà yêu cầu lưu thành tệp khác. Word: thêm danh sách, đầu trang, chân trang hoặc chú thích vào tệp .docx chưa có các phần đó thì lưu đủ; bản 2.2.0 và 2.2.1 để các phần này trống nên Word có thể báo tệp hỏng, hãy mở tệp đó bằng bản này rồi lưu lại. Word: cắt, chép hộp chữ, biểu đồ, chú thích rồi dán được chỗ khác, cả sang tài liệu khác. Excel: bảng có dòng tổng xóa hàng vẫn lưu được; ô tổng không còn hiện #NAME?; xóa hết hàng của một bảng rồi gõ tiếp thì lưu được bình thường. PowerPoint: chữ dài hơn khung không còn bị cắt sau khi lưu. Mọi loại tệp: nếu người khác thay tệp trong lúc app đang lưu, app dừng lại và hỏi trước khi ghi đè. MỚI TỪ BẢN 2.2. Thanh lệnh: biểu tượng mới, chữ rõ hơn, vừa màn hình nhỏ; chọn bảng, ảnh hay biểu đồ thì hiện thẻ lệnh tương ứng; nhấn Alt+Q để tìm lệnh (gõ không dấu cũng được); nhấn Alt để xem phím tắt. Word: hiện đúng viền bảng, hộp chữ và biểu đồ; PDF có đủ đầu trang, chân trang, số thứ tự; xóa ảnh rồi Hoàn tác thì lấy lại được ảnh. PowerPoint: hiện biểu đồ cột, thanh, đường, tròn và vẽ hình khối đúng hơn, cả khi trình chiếu và xuất PDF. Excel: tệp lớn lưu không còn làm đứng app; dùng được tên vùng, bảng, danh sách chọn và khóa trang có sẵn trong tệp. Mật khẩu: tệp được khóa theo chuẩn Office. ĐÃ SỬA. Tổng phụ cộng đúng bảng chính, chạy lại thì thay dòng cũ thay vì chèn thêm; app báo khi có công thức vòng; app hỏi trước khi PDF từ Word bị thiếu nội dung. GIỚI HẠN. (1) Tệp đặt mật khẩu mới thử với ONLYOFFICE, chưa thử với Microsoft Office thật, nên hãy giữ một bản không khóa. Máy còn dùng bản 2.1.0 không mở được tệp khóa bằng bản này. Chưa mở được tệp .doc, .xls, .ppt cũ có mật khẩu. (2) PowerPoint: một số loại biểu đồ, như miền, vành khuyên, phân tán, 3D, vẫn là khung giữ chỗ. (3) Word: chưa kéo thả được vùng có hộp chữ, biểu đồ, chú thích; hãy dùng Cắt và Dán. Cắt hoặc chép hộp chữ, biểu đồ, chú thích thì phải dán trước khi đóng app. (4) Tệp .txt, .csv mã TCVN3 hoặc VNI vẫn hiện sai dấu; tệp gốc không bị đổi. (5) Vẫn tạm ẩn: Stocks/Geography, Solver, macro Excel, dịch slide và chữ ký số PowerPoint. LƯU Ý KHI SẮP XẾP, BỎ TRÙNG, CHÈN TỔNG PHỤ TRONG EXCEL. (1) Nếu mới chọn một phần bảng, app sẽ hỏi; chọn Có để xử lý cả bảng. (2) Nếu cạnh bảng có bảng phụ như VAT hay hệ số, app sẽ hỏi; chọn Không để giữ nguyên bảng phụ. (3) Nếu app từ chối vì không rõ hàng tiêu đề hoặc công thức tổng chỉ lấy một phần bảng, hãy quét từ hàng tiêu đề đến hàng dữ liệu cuối rồi làm lại. (4) Nếu nơi khác lấy số từ một ô trong bảng, ví dụ =DT!E5, app hỏi trước, vì sau khi sắp ô đó chứa số của hạng mục khác. (5) Dòng tổng gõ số tay và dòng mục như I. Phần ngầm vẫn bị sắp lẫn với dữ liệu, giống Excel. Nên dùng công thức tổng, hoặc chừa một hàng trống. (6) Bấm một ô thì app chỉ sắp đến hàng trống gần nhất và báo phần chưa sắp. (7) Số thứ tự dạng =A5+1 giữ nguyên 1, 2, 3 theo vị trí. (8) Sau khi chèn tổng phụ, ô tổng dùng SUM sẽ cộng cả tổng phụ; app báo các ô đổi số, nên đổi sang SUBTOTAL(9,...). (9) SUBTOTAL và AGGREGATE bỏ qua tổng phụ lồng nhau như Excel, nên tệp cũ có thể hiện số khác bản 2.0.1. (10) Công thức INDIRECT, OFFSET lấy một phần bảng sẽ đổi kết quả sau khi sắp, giống Excel. (11) Tệp có UNIQUE, FILTER, SORT, TRANSPOSE: nên chèn, xóa hàng trong Excel.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLOfficeStudio-Setup-v2.2.3.exe",
+      "installerSha256": "4E96546644BD849D8E77EAC3AE28529B90EA10DA479EE648899DB32F1891B2F1",
+      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLOfficeStudio-v2.2.3.exe",
+      "portableSha256": "D6D89B326EDDE3DEDEC0B6D3C4D86F6EDAD869BF231103602B44AAF805566AE1"
+    },
+    "TKLWatermarkPro": {
+      "appName": "TKL Watermark Pro (TKL Mark)",
+      "latestVersion": "1.1.0",
+      "publishedAt": "2026-11-22",
+      "releaseNotes": "Bản cập nhật v1.1.0: Đồng bộ biểu tượng nhận diện thương hiệu TKL (khung bo trắng, logo TKL và nhãn góc WM màu cam hổ phách), rút gọn tên shortcut ngoài Desktop thành 'TKL Mark' hiển thị gọn 1 dòng, bổ sung hệ thống tự động cập nhật OTA tải nền an toàn (xác minh SHA-256, nút Hủy tải) và hộp thoại Giới thiệu & Thông tin bản quyền kèm Giấy phép Mã nguồn mở.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLWatermarkPro-Setup-v1.1.0.exe",
+      "installerSha256": "D6905B0135F1B6EAC10995C191F5DA9E265C8E6AC78B400E1D4C8305BDEE573A",
+      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLWatermarkPro.exe",
+      "portableSha256": "B25E9D508270A17D9DCE16088A8F02D4AE8E4B1F2F4730B1ACE82E7D76D8B188"
+    },
+    "TKLLarkImageDownloader": {
+      "appName": "TKL Lark Image Downloader (TKL Lark)",
+      "latestVersion": "1.1.0",
+      "publishedAt": "2026-11-24",
+      "releaseNotes": "Bản cập nhật v1.1.0: Bổ sung tính năng tải video gốc (tin nhắn video, video nhúng bài viết Post, tệp video đính kèm .mp4/.mov/.mkv/.webm..., nhận diện định dạng qua magic bytes, tăng timeout tải tệp lớn lên 15 phút), giữ đầy đủ tính năng tải ảnh gốc từ nhóm Lark / Feishu, tự động đặt thư mục lưu theo tên nhóm, Resume chống trùng và cập nhật OTA qua GitHub HTTPS kèm xác minh SHA-256.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLLarkImageDownloader-Setup-v1.1.0.exe",
+      "installerSha256": "975FF7A5C2AC7F90D35C66EA70886D4BE7377A58875FFEB71E476C05909179D0",
+      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLLarkImageDownloader.exe",
+      "portableSha256": "C6FFA6D90EB6FF38D098BD206A9287D8AABBE194266BC5A72CDA01C640465DF4"
+    },
+    "TKLMarkiMediaDownloader": {
+      "appName": "TKL Marki Media Downloader (TKL Marki)",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-11-24",
+      "releaseNotes": "Phát hành v1.0.0: Công cụ tải toàn bộ ảnh & video gốc kèm metadata từ Marki (manage.markicam.com). Hỗ trợ đăng nhập trực tiếp qua Microsoft Edge WebView2 (kèm dự phòng dán Cookie/cURL và lưu mã hóa Windows DPAPI), tự động tải danh sách nhóm/thành viên/mẫu Watermark/Album DIY, lọc ngày/thành viên/watermark/Collage, tải song song 2–8 luồng có Resume chống trùng, xuất CSV metadata chuẩn Excel và tự động cập nhật OTA qua GitHub HTTPS kèm xác minh SHA-256.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLMarkiMediaDownloader-Setup-v1.0.0.exe",
+      "installerSha256": "D38CF0A3D321E27A6805A22875AB8D34F303EBE884F67CD46128533C23EF1CD3",
+      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLMarkiMediaDownloader.exe",
+      "portableSha256": "406E539F7294320F38A6754CE9403B9FDF520A2A15046E38C94ABEFE7D21B5E7"
+    },
+    "TKLCamera": {
+      "appName": "TKL Camera (Android)",
+      "latestVersion": "1.7.0",
+      "publishedAt": "2026-12-15",
+      "releaseNotes": "Bản cập nhật v1.7.0 (Build 55): Sửa hướng chụp trên dấu và bản đồ nhỏ cho đúng hướng camera (dọc, ngang, camera trước). Đóng dấu ảnh cũ theo đúng ngày giờ và vị trí lưu trong ảnh, xem trước và sửa được giờ từng ảnh. Sửa lỗi giờ trên khung xem trước có lúc đứng yên. Cài mới sẽ vào dự án bạn chụp gần nhất. Hãy cài đè lên bản cũ, không gỡ ứng dụng trước.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
+      "apkSha256": "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
+      "installerSha256": "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
+      "rolloutPercent": 100
+    }
+  }
 }
