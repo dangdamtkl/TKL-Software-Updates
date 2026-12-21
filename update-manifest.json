@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T21:33:09.0175202+07:00",
+  "generatedAt": "2026-12-21T20:27:06.5274332+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
-      "latestVersion": "1.4.1",
-      "publishedAt": "2026-12-17",
-      "releaseNotes": "Bản cập nhật v1.4.1: Sửa lỗi không sao chép được ảnh chụp màn hình vào Clipboard, báo 'Not enough memory resources' (0x80070008), khi ứng dụng khác dùng cạn tài nguyên Clipboard của Windows. Khi gặp tình trạng này, TKL Pen tự chuyển sang cách sao chép dự phòng. Thông báo lỗi nay gợi ý lưu ảnh ra tệp. Từ bản 1.4 có thêm Bảng trắng nhiều trang, lưu và mở lại được, xuất PNG và PDF.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.4.1.exe",
-      "installerSha256": "7CC44D5A216B2D14865DEA3C25761DEFBB8D892ED9336688CC2F56D8C147EBF1",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-v1.4.1.exe",
-      "portableSha256": "96C14E7CC1633DFC4DD035C2B2BF282B74F01C539642924C1C60C830DD595F50"
+      "latestVersion": "1.4.2",
+      "publishedAt": "2026-12-21",
+      "releaseNotes": "Bản cập nhật v1.4.2: Mỗi lần mở, TKL Pen luôn bắt đầu bằng bút màu đỏ, không còn giữ màu dùng lần trước (ví dụ màu trắng khó thấy trên nền sáng). Trong lúc dùng vẫn đổi màu như bình thường. Độ dày nét, độ mờ và vị trí thanh công cụ vẫn được nhớ. Từ bản 1.4.1 đã sửa lỗi không sao chép được ảnh chụp màn hình vào Clipboard.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.4.2.exe",
+      "installerSha256": "F7AD40765824FB28C9C828FFA64633DE7920C859C607D7C50E03A51B93661D44",
+      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-v1.4.2.exe",
+      "portableSha256": "04D40B33070F054A8032C6EE26478BE61385782CDB50374803191D22C1F08D7D"
     },
     "TKLPdfStudio": {
       "appName": "TKLPdfStudio (TKL PDF)",
