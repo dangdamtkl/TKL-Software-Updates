@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:27:06.5274332+07:00",
+  "generatedAt": "2026-12-22T11:15:08.4629162+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -14,13 +14,13 @@
     },
     "TKLPdfStudio": {
       "appName": "TKLPdfStudio (TKL PDF)",
-      "latestVersion": "2.2.1",
-      "publishedAt": "2026-12-17",
-      "releaseNotes": "Bản cập nhật v2.2.1. ĐÃ SỬA KHI XUẤT BẢNG PDF SANG EXCEL. Khối lượng ghi ba số lẻ bằng dấu chấm, như 12.500 (tức 12,5), không còn bị đọc thành 12500 khi bảng có đơn giá và thành tiền để đối chiếu; áp dụng cả khi có nhiều cột đơn giá vật liệu, nhân công, máy, hoặc tên cột xuống nhiều dòng. Sau khi xuất, app hiện danh sách đầy đủ các ô cần kiểm, cả khi xuất hàng loạt. LƯU Ý KHI XUẤT BẢNG PDF SANG EXCEL. Số viết kiểu 12.500 có thể là mười hai nghìn rưỡi hoặc 12,5. TKL PDF dùng đơn giá và thành tiền trong bảng để phân biệt. Ô nào chưa chắc, hoặc đọc khác cách thông thường, được tô vàng và liệt kê sau khi xuất. Ô giữ nguyên dạng chữ sẽ không được tính trong hàm cộng cho tới khi bạn sửa. Trong các bảng sau, app chưa phân biệt được và có thể đọc 12,5 thành 12500 mà không báo, giống các bản trước. Nếu khối lượng có ba số lẻ viết bằng dấu chấm, hãy kiểm lại cột khối lượng: (1) Bảng chỉ có khối lượng, không có đơn giá và thành tiền. (2) Bảng ghi thành tiền riêng cho vật liệu, nhân công mà không có đơn giá. (3) Bảng có thuế, giảm giá hoặc chi phí chung mà chỉ có một hàng. (4) Bảng không có dòng tiêu đề, hoặc cột đơn giá có tên lạ, ví dụ 'Hao phí khác', 'Thợ'. (5) Bảng có dòng chữ nằm sát phía trên và vắt qua cột đơn giá, ví dụ 'Giá trị hợp đồng: ... đồng'. (6) Bảng không có đường kẻ, các cột sát nhau làm nhiều số dính vào một ô. Nếu thành tiền tính bằng nghìn đồng, hãy ghi '(1000đ)' ở tiêu đề. Nếu không ghi, hoặc ghi là '(đ)', app có thể giữ khối lượng ở dạng chữ hoặc đọc 12.500 thành 12,5. Các ô đó đều được tô vàng để bạn kiểm. Tệp CSV không tô màu được.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.2.1.exe",
-      "installerSha256": "54A02973536EE63265E42E3D3E2FE8494BA9CF4D5F5A3E150F1B25FB94C9C0FE",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-v2.2.1.exe",
-      "portableSha256": "6D807A30032C96FA8287FEFED7ADF6AE6E901429CC56473B901B0E84C4F26366"
+      "latestVersion": "2.2.2",
+      "publishedAt": "2026-12-22",
+      "releaseNotes": "Bản cập nhật v2.2.2. ĐÃ SỬA KHI GHÉP PDF. Bấm cột Tên tệp trong cửa sổ ghép giờ sắp xếp đúng thứ tự các tệp được ghép; trước đây bảng hiện theo tên nhưng bản ghép vẫn theo thứ tự cũ. Tên có số được xếp như File Explorer, ví dụ Trang 2 đứng trước Trang 10, cả khi thêm cả thư mục hoặc chọn nhiều tệp rồi bấm chuột phải Combine with TKL PDF. Chọn nhiều tệp rồi bấm Combine with TKL PDF khi app chưa mở không còn bị chia ra hai cửa sổ ghép. TỪ BẢN 2.2.1. ĐÃ SỬA KHI XUẤT BẢNG PDF SANG EXCEL. Khối lượng ghi ba số lẻ bằng dấu chấm, như 12.500 (tức 12,5), không còn bị đọc thành 12500 khi bảng có đơn giá và thành tiền để đối chiếu; áp dụng cả khi có nhiều cột đơn giá vật liệu, nhân công, máy, hoặc tên cột xuống nhiều dòng. Sau khi xuất, app hiện danh sách đầy đủ các ô cần kiểm, cả khi xuất hàng loạt. LƯU Ý KHI XUẤT BẢNG PDF SANG EXCEL. Số viết kiểu 12.500 có thể là mười hai nghìn rưỡi hoặc 12,5. TKL PDF dùng đơn giá và thành tiền trong bảng để phân biệt. Ô nào chưa chắc, hoặc đọc khác cách thông thường, được tô vàng và liệt kê sau khi xuất. Ô giữ nguyên dạng chữ sẽ không được tính trong hàm cộng cho tới khi bạn sửa. Trong các bảng sau, app chưa phân biệt được và có thể đọc 12,5 thành 12500 mà không báo, giống các bản trước. Nếu khối lượng có ba số lẻ viết bằng dấu chấm, hãy kiểm lại cột khối lượng: (1) Bảng chỉ có khối lượng, không có đơn giá và thành tiền. (2) Bảng ghi thành tiền riêng cho vật liệu, nhân công mà không có đơn giá. (3) Bảng có thuế, giảm giá hoặc chi phí chung mà chỉ có một hàng. (4) Bảng không có dòng tiêu đề, hoặc cột đơn giá có tên lạ, ví dụ 'Hao phí khác', 'Thợ'. (5) Bảng có dòng chữ nằm sát phía trên và vắt qua cột đơn giá, ví dụ 'Giá trị hợp đồng: ... đồng'. (6) Bảng không có đường kẻ, các cột sát nhau làm nhiều số dính vào một ô. Nếu thành tiền tính bằng nghìn đồng, hãy ghi '(1000đ)' ở tiêu đề. Nếu không ghi, hoặc ghi là '(đ)', app có thể giữ khối lượng ở dạng chữ hoặc đọc 12.500 thành 12,5. Các ô đó đều được tô vàng để bạn kiểm. Tệp CSV không tô màu được.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-Setup-v2.2.2.exe",
+      "installerSha256": "3731249EFA8074DC233BD0BBF7762D1BB8CDF69A5E0CEB0AB2C9A529F8B58499",
+      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLPdfStudio-v2.2.2.exe",
+      "portableSha256": "38C70951FFA82FCCFB8728DD35CD833C251B59EC3C9DEE58E14218FBFB0200A4"
     },
     "TKLOfficeStudio": {
       "appName": "TKLOfficeStudio (TKL Office)",
