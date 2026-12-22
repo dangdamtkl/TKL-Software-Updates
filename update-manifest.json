@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:15:08.4629162+07:00",
+  "generatedAt": "2026-12-22T17:28:05.6475221+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.7.0",
-      "publishedAt": "2026-12-15",
-      "releaseNotes": "Bản cập nhật v1.7.0 (Build 55): Sửa hướng chụp trên dấu và bản đồ nhỏ cho đúng hướng camera (dọc, ngang, camera trước). Đóng dấu ảnh cũ theo đúng ngày giờ và vị trí lưu trong ảnh, xem trước và sửa được giờ từng ảnh. Sửa lỗi giờ trên khung xem trước có lúc đứng yên. Cài mới sẽ vào dự án bạn chụp gần nhất. Hãy cài đè lên bản cũ, không gỡ ứng dụng trước.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
-      "apkSha256": "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.7.0.apk",
-      "installerSha256": "283B8A4CE8B1ABAD0F28016D7FDD25AF26682002FF627CC830F2CC75AFA40A85",
+      "latestVersion": "1.8.0",
+      "publishedAt": "2026-12-22",
+      "releaseNotes": "Bản cập nhật v1.8.0: Dự án có thể có nhiều khu vực chấm công (ví dụ cổng chính và cổng phụ); đứng trong khu vực nào cũng chấm công được, màn hình hiện tên khu vực. Ảnh thư viện không có GPS được gán theo vị trí dự án. Hãy cài đè lên bản cũ, không gỡ app trước khi cài, để không mất ảnh chưa đồng bộ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.8.0.apk",
+      "apkSha256": "8909377FFD7D931F6DCAD34894C4B9DE03CF008C7D6FADC1122503BF4C274269",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.8.0.apk",
+      "installerSha256": "8909377FFD7D931F6DCAD34894C4B9DE03CF008C7D6FADC1122503BF4C274269",
       "rolloutPercent": 100
     }
   }
