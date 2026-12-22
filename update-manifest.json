@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:22:57.0408370+07:00",
+  "generatedAt": "2026-12-22T21:39:22.4204376+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.9.1",
+      "latestVersion": "1.10.0",
       "publishedAt": "2026-12-22",
-      "releaseNotes": "Bản cập nhật v1.9.1: Các nút trong thông báo Ngoài khu vực chấm công không còn xếp thành một cột dài: nút Chỉ đường bằng Google Maps nằm trên cùng, Cập nhật GPS và Đóng nằm cạnh nhau. Thông báo Làm mới dự án và Giới thiệu cũng gọn lại. Từ bản 1.9.0: màn Chấm công chỉ đường tới khu vực chấm công, nút Vào ca và Ra ca luôn ở cuối màn hình, và đã sửa lỗi ảnh đã lên máy chủ vẫn bị gửi lại mãi khi mạng yếu. Hãy cài đè lên bản cũ, không gỡ app trước khi cài, để không mất ảnh chưa đồng bộ.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.9.1.apk",
-      "apkSha256": "8418B08F2E922B97C692B35184F4BB10AFF74DD73169D6C356E481FEB9275809",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.9.1.apk",
-      "installerSha256": "8418B08F2E922B97C692B35184F4BB10AFF74DD73169D6C356E481FEB9275809",
+      "releaseNotes": "Bản cập nhật v1.10.0: Vào ca và Ra ca chỉ chụp bằng camera trước (chụp mặt người chấm công) để tránh chấm công hộ; khi chấm công không đổi được sang camera sau. Chấm xong app tự trở lại camera đang dùng. Từ bản 1.9: chỉ đường tới khu vực chấm công, nút Vào ca/Ra ca luôn ở cuối màn hình, sửa lỗi ảnh gửi lại mãi khi mạng yếu. Hãy cài đè lên bản cũ, không gỡ app trước khi cài, để không mất ảnh chưa đồng bộ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.10.0.apk",
+      "apkSha256": "0CCDCE9CCCF00902C4F4245523BF71F1D5EA0F7478A04E32E5CC21CEBFF147AF",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.10.0.apk",
+      "installerSha256": "0CCDCE9CCCF00902C4F4245523BF71F1D5EA0F7478A04E32E5CC21CEBFF147AF",
       "rolloutPercent": 100
     }
   }
