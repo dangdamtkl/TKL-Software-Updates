@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T17:28:05.6475221+07:00",
+  "generatedAt": "2026-12-22T19:31:27.8549112+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.8.0",
+      "latestVersion": "1.9.0",
       "publishedAt": "2026-12-22",
-      "releaseNotes": "Bản cập nhật v1.8.0: Dự án có thể có nhiều khu vực chấm công (ví dụ cổng chính và cổng phụ); đứng trong khu vực nào cũng chấm công được, màn hình hiện tên khu vực. Ảnh thư viện không có GPS được gán theo vị trí dự án. Hãy cài đè lên bản cũ, không gỡ app trước khi cài, để không mất ảnh chưa đồng bộ.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.8.0.apk",
-      "apkSha256": "8909377FFD7D931F6DCAD34894C4B9DE03CF008C7D6FADC1122503BF4C274269",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.8.0.apk",
-      "installerSha256": "8909377FFD7D931F6DCAD34894C4B9DE03CF008C7D6FADC1122503BF4C274269",
+      "releaseNotes": "Bản cập nhật v1.9.0: Đứng ngoài khu vực chấm công, màn Chấm công chỉ còn bao xa, đi hướng nào, có mũi tên la bàn, bản đồ nhỏ và nút Chỉ đường bằng Google Maps. Nút Vào ca và Ra ca luôn nằm ở cuối màn hình, không cần kéo. Đã sửa lỗi ảnh đã lên máy chủ nhưng máy vẫn gửi lại mãi khi mạng yếu. Hãy cài đè lên bản cũ, không gỡ app trước khi cài, để không mất ảnh chưa đồng bộ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.9.0.apk",
+      "apkSha256": "F4D8D402DD1E8B823A264AB048807D8874E42179F2E2CE8CF0E62ECFD69A340B",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.9.0.apk",
+      "installerSha256": "F4D8D402DD1E8B823A264AB048807D8874E42179F2E2CE8CF0E62ECFD69A340B",
       "rolloutPercent": 100
     }
   }
