@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T16:52:15.4196583+07:00",
+  "generatedAt": "2026-12-26T14:55:24.2532887+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.11.0",
-      "publishedAt": "2026-12-23",
-      "releaseNotes": "Vào ca/Ra ca tự chọn dự án theo khu vực chấm công bạn đang đứng; ngoài vùng thì chỉ đường tới khu vực gần nhất của mọi dự án. Sửa lỗi bị chỉ về Cổng 1 khi đang ở Cổng 3. Ảnh gửi theo từng phần nhỏ, mạng yếu không phải gửi lại từ đầu. Cài đè lên bản cũ, KHÔNG gỡ app trước.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.11.0.apk",
-      "apkSha256": "B589C0DA5706AC28FB7DA885D3C648147EAA8162BB528E978F9D84FA7F5B8CD4",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.11.0.apk",
-      "installerSha256": "B589C0DA5706AC28FB7DA885D3C648147EAA8162BB528E978F9D84FA7F5B8CD4",
+      "latestVersion": "1.11.1",
+      "publishedAt": "2026-12-26",
+      "releaseNotes": "Sửa lỗi ảnh bị ngược 180° dưới khung đóng dấu khi cầm ngang máy chụp bằng camera trước. Cầm máy lộn ngược thì ảnh và khung cũng đúng chiều. Cài đè lên bản cũ, KHÔNG gỡ app trước.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.11.1.apk",
+      "apkSha256": "B6C413664D58BD9948992D6B147FD1C938FF09E5A5F8318B73102E9D3B4CC6C3",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.11.1.apk",
+      "installerSha256": "B6C413664D58BD9948992D6B147FD1C938FF09E5A5F8318B73102E9D3B4CC6C3",
       "rolloutPercent": 100
     }
   }
