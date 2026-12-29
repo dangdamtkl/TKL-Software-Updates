@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T14:55:24.2532887+07:00",
+  "generatedAt": "2026-12-29T11:26:51.1523148+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.11.1",
-      "publishedAt": "2026-12-26",
-      "releaseNotes": "Sửa lỗi ảnh bị ngược 180° dưới khung đóng dấu khi cầm ngang máy chụp bằng camera trước. Cầm máy lộn ngược thì ảnh và khung cũng đúng chiều. Cài đè lên bản cũ, KHÔNG gỡ app trước.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.11.1.apk",
-      "apkSha256": "B6C413664D58BD9948992D6B147FD1C938FF09E5A5F8318B73102E9D3B4CC6C3",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.11.1.apk",
-      "installerSha256": "B6C413664D58BD9948992D6B147FD1C938FF09E5A5F8318B73102E9D3B4CC6C3",
+      "latestVersion": "1.12.0",
+      "publishedAt": "2026-12-29",
+      "releaseNotes": "Bản 1.12.0: Khi có bản sửa lỗi quan trọng, TKL có thể yêu cầu bắt buộc cập nhật. Lúc đó app hiện hộp thoại cập nhật không đóng được cho tới khi cài xong bản mới; khi mất mạng app vẫn dùng bình thường. Ảnh đã chụp vẫn được giữ khi cài đè. Cài đè lên bản cũ, KHÔNG gỡ app trước.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.12.0.apk",
+      "apkSha256": "07158C5321DEC92BCE47A2E0E5CF07B1B92E8E17BA5AE345BDE46A4EA382340C",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.12.0.apk",
+      "installerSha256": "07158C5321DEC92BCE47A2E0E5CF07B1B92E8E17BA5AE345BDE46A4EA382340C",
       "rolloutPercent": 100
     }
   }
