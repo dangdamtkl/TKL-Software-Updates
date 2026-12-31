@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T11:18:15.8728168+07:00",
+  "generatedAt": "2026-12-31T12:22:59.8863502+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.13.0",
+      "latestVersion": "1.14.0",
       "publishedAt": "2026-12-31",
-      "releaseNotes": "Bản 1.13.0: Nút \"Đóng dấu ảnh sẵn\" chỉ hiện với người được cấp quyền đóng dấu ảnh. Nếu cần dùng, hãy nhờ quản trị viên cấp quyền rồi mở lại app. Chụp ảnh, quay video và chấm công không thay đổi. Cài đè lên bản cũ, KHÔNG gỡ app trước để không mất ảnh chưa đồng bộ.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.13.0.apk",
-      "apkSha256": "032208FD0FA0F92D7E37BD24E81F87D0B6825659A59E5340B5FA1D0EF6157574",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.13.0.apk",
-      "installerSha256": "032208FD0FA0F92D7E37BD24E81F87D0B6825659A59E5340B5FA1D0EF6157574",
+      "releaseNotes": "Bản 1.14.0: Ảnh hoặc lượt chấm công bị máy chủ từ chối nay hiện rõ lý do và gửi lại được, không còn nằm im. Ảnh chưa gửi gắn với đúng người đã chụp khi nhiều người dùng chung máy. Tự chọn ca có giờ bắt đầu gần nhất, ra ca theo đúng ca đã vào; giờ công, đi muộn, về sớm tính giống trang quản trị. Cài đè lên bản cũ, KHÔNG gỡ app trước để không mất ảnh chưa đồng bộ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.14.0.apk",
+      "apkSha256": "756ACC6086942A8B649270A33FE4D82AB9649B049E070B634AD5C9CB1BBFF7EA",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.14.0.apk",
+      "installerSha256": "756ACC6086942A8B649270A33FE4D82AB9649B049E070B634AD5C9CB1BBFF7EA",
       "rolloutPercent": 100
     }
   }
