@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T17:27:05.6422639+07:00",
+  "generatedAt": "2027-01-01T09:08:40.2691206+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
@@ -64,13 +64,13 @@
     },
     "TKLCamera": {
       "appName": "TKL Camera (Android)",
-      "latestVersion": "1.14.1",
-      "publishedAt": "2026-12-31",
-      "releaseNotes": "Bản 1.14.1: Bản đồ trong Thư viện nay hiện đủ mọi ảnh có tọa độ, kể cả ảnh cũ, không còn chỉ 160 ảnh mới nhất. Cụm ảnh ở phía trên không còn bị thanh nút che. Khi không tải được bản đồ, app báo rõ. Cài đè lên bản cũ, KHÔNG gỡ app trước để không mất ảnh chưa đồng bộ.",
-      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.14.1.apk",
-      "apkSha256": "7A844BD3E11E2EED68EC2DEBC853F2CCE9296FF20447F98E24E4CE07407DD125",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.14.1.apk",
-      "installerSha256": "7A844BD3E11E2EED68EC2DEBC853F2CCE9296FF20447F98E24E4CE07407DD125",
+      "latestVersion": "1.14.2",
+      "publishedAt": "2027-01-01",
+      "releaseNotes": "Bản cập nhật v1.14.2: Lượt chấm công được gửi trước ảnh, không còn phải đợi gửi xong hết ảnh và video. Chấm công trong lúc đang gửi ảnh thì lượt đó được gửi ngay trước ảnh kế tiếp. Khi mất mạng, ứng dụng dừng lại chờ thay vì thử từng mục, rồi gửi tiếp khi có mạng; lượt chấm công và ảnh chưa gửi vẫn giữ trên điện thoại. Bản 1.14.1 đã sửa bản đồ hiện đủ mọi ảnh có tọa độ.",
+      "apkUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.14.2.apk",
+      "apkSha256": "47FCE4402643EC6144EFFF5D06E395677D6CD5F3392A2012B815F4A05BF19D09",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLCamera-v1.14.2.apk",
+      "installerSha256": "47FCE4402643EC6144EFFF5D06E395677D6CD5F3392A2012B815F4A05BF19D09",
       "rolloutPercent": 100
     }
   }
