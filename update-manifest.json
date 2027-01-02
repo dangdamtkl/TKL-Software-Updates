@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:08:40.2691206+07:00",
+  "generatedAt": "2027-01-02T10:44:57.8908921+07:00",
   "apps": {
     "TKLScreenPen": {
       "appName": "TKL Pen",
-      "latestVersion": "1.4.2",
-      "publishedAt": "2026-12-21",
-      "releaseNotes": "Bản cập nhật v1.4.2: Mỗi lần mở, TKL Pen luôn bắt đầu bằng bút màu đỏ, không còn giữ màu dùng lần trước (ví dụ màu trắng khó thấy trên nền sáng). Trong lúc dùng vẫn đổi màu như bình thường. Độ dày nét, độ mờ và vị trí thanh công cụ vẫn được nhớ. Từ bản 1.4.1 đã sửa lỗi không sao chép được ảnh chụp màn hình vào Clipboard.",
-      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v1.4.2.exe",
-      "installerSha256": "F7AD40765824FB28C9C828FFA64633DE7920C859C607D7C50E03A51B93661D44",
-      "portableExeUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-v1.4.2.exe",
-      "portableSha256": "04D40B33070F054A8032C6EE26478BE61385782CDB50374803191D22C1F08D7D"
+      "latestVersion": "2.0.0",
+      "publishedAt": "2027-01-02",
+      "releaseNotes": "Bản cập nhật v2.0.0: TKL Pen được viết lại toàn bộ để nhẹ và nhanh hơn. Các công cụ, phím tắt và cài đặt của bạn được giữ nguyên. NHẸ HƠN: bộ cài khoảng 7 MB, trước đây 59 MB. Khi chạy nền dùng khoảng 6 đến 12 MB bộ nhớ, trước đây gần 100 MB. Tẩy khi trên màn hình có nhiều nét không còn bị khựng. ĐÃ SỬA: mỗi lần tự cập nhật, app không còn bật lại tự khởi động cùng Windows hay tạo lại biểu tượng Desktop mà bạn đã bỏ. LƯU Ý VỀ TỆP BẢNG: bản này mở được tệp .tklboard đã lưu bằng bản cũ, nhưng tệp lưu bằng bản 2.0 thì bản 1.4.2 trở về trước không mở được. Khi lưu đè lên tệp cũ, app hỏi trước. Nếu còn máy dùng bản cũ, hãy lưu thành tệp khác. LƯU Ý KHI CẬP NHẬT: hãy lưu bảng đang mở trước khi bấm cập nhật. Không còn bản Portable; nếu đang dùng tệp TKLScreenPen.exe chạy trực tiếp, hãy chọn cập nhật bằng bộ cài Setup.",
+      "installerUrl": "https://github.com/dangdamtkl/TKL-Software-Updates/releases/download/latest/TKLScreenPen-Setup-v2.0.0.exe",
+      "installerSha256": "D5A9079AAADE538FEC190DF2B1FE923FD015DAAA37784632F41345E106CBC88D"
     },
     "TKLPdfStudio": {
       "appName": "TKLPdfStudio (TKL PDF)",
